@@ -1,0 +1,2241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Red spider lilies, typed in code</title>
+<meta name="claude:search" content="Five red spider lilies (higanbana, Lycoris radiata) drawn live in 3D from about eighty thousand characters of the page's own source code. They are typed in white, unfurl, bleed red from the throat outward, beat like a heart and finally drift away, while a code panel shows the function being typed. Drag to orbit, scroll or pinch to zoom, scrub the timeline, optional synthesized sound.">
+<meta name="theme-color" content="#080708">
+<meta name="description" content="Five red spider lilies drawn live in 3D from 85,761 characters of the page's own source code. Drag to orbit.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Red spider lilies, typed in code">
+<meta property="og:description" content="Five red spider lilies drawn live in 3D from 85,761 characters of the page's own source code. Drag to orbit.">
+<meta property="og:url" content="https://flame0826.github.io/red-spider-lilies/">
+<meta property="og:image" content="https://flame0826.github.io/red-spider-lilies/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!--
+  The sheet-stack technique, the lighting model and the text layout are a
+  browser port of FORM//FLUX by Sxnjiq (https://github.com/Sxnjiq/formflux).
+
+  MIT License. Copyright (c) 2026 Sxnjiq
+  Permission is hereby granted, free of charge, to any person obtaining a copy
+  of this software and associated documentation files (the "Software"), to deal
+  in the Software without restriction, including without limitation the rights
+  to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+  copies of the Software, and to permit persons to whom the Software is
+  furnished to do so, subject to the following conditions: the above copyright
+  notice and this permission notice shall be included in all copies or
+  substantial portions of the Software. THE SOFTWARE IS PROVIDED "AS IS",
+  WITHOUT WARRANTY OF ANY KIND.
+
+  Type: DejaVu Sans Mono, ASCII subset (Bitstream Vera / DejaVu licence).
+-->
+<style>
+@font-face {
+  font-family: "DejaVu Sans Mono"; font-weight: 400;
+  src: url(data:font/woff;base64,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) format("woff");
+}
+@font-face {
+  font-family: "DejaVu Sans Mono"; font-weight: 700;
+  src: url(data:font/woff;base64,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) format("woff");
+}
+
+/* Layout: one screen, nothing scrolls. Wide windows put the code panel in a
+   column on the left and give the flowers the full height on the right; tall
+   windows stack the flowers over the panel, as on a phone. One dark theme:
+   the script moves the colours below from bone to blood as the lilies turn. */
+:root {
+  --ground: #080708;
+  --rule: #343032;
+  --text: #ccc8c8;
+  --faint: #686365;
+  --accent: #f4f0ec;
+  --bar: #eeeae6;
+  --call: #ece8e6;
+  --keyword: #9e989a;
+  --number: #f6f2f0;
+  --comment: #787274;
+  --string: #989294;
+  --mono: "DejaVu Sans Mono", ui-monospace, Menlo, Consolas, monospace;
+  --size: 13px;
+  --row: 22px;
+  --pad: 20px;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body {
+  overflow: hidden;
+  background: var(--ground);
+  color: var(--text);
+  font: var(--size)/var(--row) var(--mono);
+  -webkit-text-size-adjust: 100%;
+}
+#app {
+  display: grid;
+  height: 100%;
+  grid-template-rows: minmax(0, 1.8fr) minmax(0, 1fr);
+}
+
+/* the flowers */
+#stage { position: relative; min-width: 0; min-height: 0; background: #000; }
+#view {
+  display: block; width: 100%; height: 100%;
+  touch-action: none; cursor: grab; outline: none;
+}
+#view:active { cursor: grabbing; }
+#view:focus-visible { outline: 1px solid var(--faint); outline-offset: -5px; }
+#hint, #sorry {
+  position: absolute; left: 0; right: 0; margin: 0;
+  text-align: center; pointer-events: none;
+}
+#hint {
+  top: 14px; right: 18px; text-align: right; color: var(--faint);
+  font-size: 11px; letter-spacing: 0.08em;
+  transition: opacity 0.6s;
+}
+#hint.seen { opacity: 0; }
+#hint .touch { display: none; }
+@media (pointer: coarse) {
+  #hint .mouse { display: none; }
+  #hint .touch { display: inline; }
+}
+#sorry { top: 40%; padding: 0 var(--pad); white-space: pre-wrap; }
+
+/* the code */
+#panel {
+  display: flex; flex-direction: column;
+  min-width: 0; min-height: 0;
+  border-top: 1px solid var(--rule);
+}
+#title { display: none; }
+#head, #foot {
+  display: flex; gap: 1ch; align-items: center;
+  padding: 7px var(--pad);
+  white-space: nowrap; overflow: hidden;
+}
+#head { border-bottom: 1px solid var(--rule); }
+#file { color: var(--faint); }
+#func { color: var(--accent); font-weight: 700; }
+#status {
+  display: flex; align-items: center; gap: 1ch;
+  margin-left: auto; color: var(--faint);
+}
+#status i {
+  width: 7px; height: 7px; border-radius: 50%;
+  background: var(--bar);
+}
+#code {
+  position: relative; flex: 1; min-height: 0; overflow: hidden;
+  -webkit-mask-image: linear-gradient(transparent, #000 22%, #000 62%, transparent);
+  mask-image: linear-gradient(transparent, #000 22%, #000 62%, transparent);
+}
+#code::after {
+  content: ""; position: absolute; top: 0; right: 0; bottom: 0; width: 56px;
+  background: linear-gradient(90deg, transparent, var(--ground));
+}
+#lines {
+  will-change: transform;
+  transition: transform 0.16s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.row {
+  height: var(--row); padding-left: var(--pad);
+  white-space: pre; opacity: 0.5;
+}
+.row.far { opacity: 0.2; }
+.row.on { opacity: 1; }
+.row i, #probe i {
+  display: inline-block; width: 4ch; margin-right: 2ch;
+  text-align: right; font-style: normal; color: var(--faint);
+}
+.row.on i { color: var(--accent); }
+.c { color: var(--comment); }
+.s { color: var(--string); }
+.n { color: var(--number); }
+.k { color: var(--keyword); }
+.f { color: var(--call); }
+#band {
+  position: absolute; left: 0; right: 0; height: var(--row);
+  border-left: 2px solid var(--bar);
+  background: linear-gradient(90deg, var(--rule), transparent 88%);
+  opacity: 0.75;
+}
+#cursor {
+  position: absolute; left: 0; width: 1ch; height: var(--row);
+  background: var(--accent); color: var(--ground); font-weight: 700;
+}
+#probe { position: absolute; visibility: hidden; white-space: pre; padding-left: var(--pad); }
+#foot { gap: 2ch; border-top: 1px solid var(--rule); color: var(--faint); }
+#bar { color: var(--bar); }
+#count { margin-left: auto; }
+
+/* the controls */
+#controls {
+  display: flex; align-items: center; gap: 2px;
+  padding: 0 calc(var(--pad) - 10px) 6px;
+}
+button {
+  display: grid; place-items: center;
+  width: 40px; height: 40px; padding: 0; border: 0; border-radius: 4px;
+  background: none; color: var(--faint); cursor: pointer;
+  transition: color 0.15s, transform 0.1s;
+}
+button:hover { color: var(--accent); }
+button:active { transform: scale(0.92); }
+button:focus-visible, input:focus-visible {
+  outline: 1px solid var(--accent); outline-offset: -3px;
+}
+button svg { width: 16px; height: 16px; fill: currentColor; }
+button .wave { fill: none; stroke: currentColor; stroke-width: 1.4; }
+#play[aria-pressed="true"] .go, #play[aria-pressed="false"] .hold,
+#sound[aria-pressed="false"] .wave { display: none; }
+#sound[aria-pressed="true"] { color: var(--accent); }
+input[type="range"] {
+  flex: 1; min-width: 0; height: 40px; margin: 0 8px;
+  -webkit-appearance: none; appearance: none;
+  background: none; cursor: pointer;
+}
+input[type="range"]::-webkit-slider-runnable-track {
+  height: 2px;
+  background: linear-gradient(90deg, var(--bar) var(--played, 0%), var(--rule) var(--played, 0%));
+}
+input[type="range"]::-moz-range-track {
+  height: 2px;
+  background: linear-gradient(90deg, var(--bar) var(--played, 0%), var(--rule) var(--played, 0%));
+}
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none; width: 9px; height: 17px; margin-top: -7.5px;
+  border: 0; border-radius: 0; background: var(--accent);
+}
+input[type="range"]::-moz-range-thumb {
+  width: 9px; height: 17px; border: 0; border-radius: 0;
+  background: var(--accent);
+}
+
+@media (min-width: 860px) and (min-aspect-ratio: 11/10) {
+  #app {
+    grid-template-rows: none;
+    grid-template-columns: clamp(360px, 31vw, 500px) minmax(0, 1fr);
+  }
+  #panel { order: -1; border-top: 0; border-right: 1px solid var(--rule); }
+  #title {
+    display: block; padding: 24px var(--pad) 20px;
+    border-bottom: 1px solid var(--rule);
+  }
+  #title h1 {
+    margin: 0 0 6px; color: var(--accent);
+    font-size: 12px; letter-spacing: 0.24em; text-transform: uppercase;
+  }
+  #title p { margin: 0; color: var(--faint); text-wrap: pretty; }
+  #head, #foot { padding: 10px var(--pad); }
+  #controls { padding-bottom: 12px; }
+}
+@media (max-width: 480px) {
+  :root { --size: 11px; --row: 18px; --pad: 14px; }
+  button { width: 44px; height: 44px; }
+  #hint { right: 14px; font-size: 10px; letter-spacing: 0.04em; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #lines, #hint, button { transition: none; }
+}
+</style>
+</head>
+<body>
+<div id="app">
+  <section id="stage">
+    <canvas id="view" tabindex="0" role="img" aria-label="Five red spider lilies drawn from characters of this page's own code. Drag to orbit, scroll or pinch to zoom, double-click to reset the view."></canvas>
+    <p id="hint">drag to orbit &middot; <span class="mouse">scroll to zoom &middot; double-click to reset</span><span class="touch">pinch to zoom &middot; double-tap to reset</span></p>
+    <p id="sorry" hidden></p>
+  </section>
+  <aside id="panel">
+    <div id="title">
+      <h1>Red spider lilies</h1>
+      <p>Five <em>Lycoris radiata</em>, typed in white from the code below, then bled red.</p>
+    </div>
+    <div id="head">
+      <span id="file">lily.js</span><span id="func"></span>
+      <span id="status"><i></i><span id="state">typesetting</span></span>
+    </div>
+    <div id="code" aria-hidden="true">
+      <div id="band"></div>
+      <div id="lines"></div>
+      <span id="cursor"></span>
+      <span id="probe"><i>0</i><b>0000000000000000000000000000000000000000</b></span>
+    </div>
+    <div id="foot">
+      <span id="frame">frame 0000</span><span id="bar"></span><span id="count"></span>
+    </div>
+    <div id="controls">
+      <button id="play" type="button" aria-label="Play" aria-pressed="true">
+        <svg class="hold" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h3v11h-3zM9.5 2.5h3v11h-3z"/></svg>
+        <svg class="go" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 2.5v11l9-5.5z"/></svg>
+      </button>
+      <button id="again" type="button" aria-label="Replay from the start">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.6a5.4 5.4 0 1 0 5.3 6.5h-1.7A3.8 3.8 0 1 1 8 4.2c1 0 1.9.4 2.6 1L8.4 7.4h5V2.4l-1.7 1.7A5.4 5.4 0 0 0 8 2.6z"/></svg>
+      </button>
+      <input id="scrub" type="range" min="0" max="1000" value="0" aria-label="Timeline">
+      <button id="sound" type="button" aria-label="Sound" aria-pressed="false">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.5 6h2.6L8 2.8v10.4L4.1 10H1.5z"/><path class="wave" d="M10.2 5.6a3.4 3.4 0 0 1 0 4.8M12 3.8a6 6 0 0 1 0 8.4"/></svg>
+      </button>
+    </div>
+  </aside>
+</div>
+
+<script id="lily.js">
+// Red spider lilies. Every surface is a stack of small curved sheets,
+// and every sheet is a grid of points that lines of text can follow.
+const FLORETS = 7, TEPALS = 6, THREADS = 7;
+const FLOOR = -3.4;            // every scape leaves the ground down here
+// one row a lily: x, z, height, size, turn, seconds late, light
+const FIELD = [[0.00, 0.00, 0.00, 1.00, 0.30, 0.0, 1.00],
+               [-1.15, -1.00, -1.20, 0.80, 2.10, 0.5, 0.60],
+               [0.72, -1.35, -1.00, 0.76, 4.00, 0.9, 0.50],
+               [-0.30, -3.30, -2.15, 0.62, 1.00, 1.3, 0.27],
+               [-1.24, -4.00, -1.95, 0.60, 5.20, 1.6, 0.22]];
+// the order in which the seven florets of an umbel open
+const ORDER = [0, 3, 6, 2, 5, 1, 4].map(n => n / 6);
+// what the stamens are made of: 1000-7=993-7=986-7=979...
+const COUNT = Array.from({length: 143}, (_, n) => 1000 - 7 * n).join("-7=");
+// points along and across one sheet, sheets a lily, letter height, lift,
+// and how coarse the dark sheet under the letters may be
+const PARTS = [
+  {name: "tepals", nu: 48, nv: 7, each: 42, glyph: 0.0235, lift: 1.00,
+   coarse: [2, 2]},
+  {name: "threads", nu: 56, nv: 6, each: 49, glyph: 0.0200, lift: 1.25,
+   coarse: [4, 1], thin: true, chars: COUNT},
+  {name: "pedicels", nu: 14, nv: 6, each: 7, glyph: 0.0200, lift: 1.00,
+   coarse: [3, 1], thin: true},
+  {name: "scapes", nu: 90, nv: 18, each: 1, glyph: 0.0290, lift: 1.30,
+   coarse: [3, 2]}];
+// shade, deep and pale colour of the flowers and of their stalks
+const PETAL = [0.26, 0.00, 0.02, 1.00, 0.03, 0.08, 1.00, 0.40, 0.42];
+const STALK = [0.00, 0.08, 0.06, 0.03, 0.26, 0.17, 0.20, 0.52, 0.36];
+// the panel before and after the red arrives
+const BONE = {ground: [8, 7, 8], rule: [52, 48, 50], text: [204, 200, 200],
+              faint: [128, 122, 124], accent: [244, 240, 236],
+              bar: [238, 234, 230], call: [236, 232, 230],
+              keyword: [158, 152, 154], number: [246, 242, 240],
+              comment: [126, 120, 122], string: [152, 146, 148]};
+const BLOOD = {ground: [10, 6, 7], rule: [70, 28, 36], text: [216, 206, 204],
+               faint: [138, 114, 118], accent: [255, 44, 70],
+               bar: [238, 36, 64], call: [255, 150, 160],
+               keyword: [255, 70, 96], number: [248, 242, 238],
+               comment: [136, 114, 118], string: [172, 140, 142]};
+// which function the letters quote, and when
+const CUES = [[0.0, "lily.js", "growScape", "raising scapes"],
+              [1.0, "lily.js", "growTepals", "forming tepals"],
+              [3.7, "lily.js", "growThreads", "threading stamens"],
+              [5.4, "engine.js", "layText", "typesetting surface"],
+              [6.4, "lily.js", "pose", "unfurling"],
+              [7.6, "glyph.glsl", "bleed", "bleeding red"],
+              [10.2, "glyph.glsl", "drift", "releasing glyphs"],
+              [12.4, "engine.js", "renderFrame", "rendering"],
+              [15.0, "glyph.glsl", "pulse", "alive"],
+              [19.5, "glyph.glsl", "leave", "letting go"]];
+
+let POINTS = 0;
+for (const part of PARTS) {
+  part.span = part.each * part.nu * part.nv;      // points a lily
+  part.base = POINTS;
+  POINTS += part.span * FIELD.length;
+}
+// Every point of the field, one texel each: x, y, z and its lily.
+// The field is kept at two moments; the GPU draws it in between.
+const WIDE = 512, TALL = Math.ceil(POINTS / WIDE);
+const POSES = [0, 1].map(() => new Float32Array(WIDE * TALL * 4));
+for (const P of POSES) for (const part of PARTS)
+  for (let i = 0; i < part.span * FIELD.length; i++)
+    P[4 * (part.base + i) + 3] = Math.floor(i / part.span);
+const PATH = new Float64Array(90 * 3), GIRTH = new Float64Array(90);
+
+const lerp = (a, b, k) => a + (b - a) * k;
+
+function smooth(a, b, x) {
+  const k = Math.min(Math.max((x - a) / (b - a), 0), 1);
+  return k * k * (3 - 2 * k);
+}
+
+function unit(v) {
+  const n = Math.sqrt(v[0] * v[0] + v[1] * v[1] + v[2] * v[2]);
+  const k = 1 / Math.max(n, 1e-9);
+  v[0] *= k; v[1] *= k; v[2] *= k;
+  return v;
+}
+
+function cross(a, b, out = [0, 0, 0]) {
+  const x = a[1] * b[2] - a[2] * b[1], y = a[2] * b[0] - a[0] * b[2];
+  out[2] = a[0] * b[1] - a[1] * b[0]; out[0] = x; out[1] = y;
+  return out;
+}
+
+function blend(out, a, ka, b, kb) {
+  // out = a * ka + b * kb
+  out[0] = a[0] * ka + b[0] * kb;
+  out[1] = a[1] * ka + b[1] * kb;
+  out[2] = a[2] * ka + b[2] * kb;
+  return out;
+}
+
+// What depends only on how far along a ribbon or a thread a point is:
+// narrow at the throat, widest past the middle, then a point.
+const RIBBON = Array.from({length: 48}, (_, a) => {
+  const s = a / 47;
+  const belly = Math.abs(Math.sin(Math.PI * s ** 0.85)) ** 0.75;
+  return {s, bend: s ** 1.35, width: 0.054 * (0.30 * (1 - s) ** 2 + belly)};
+});
+// seven points across a ribbon, with the cosine and sine of their phase
+const ACROSS = Array.from({length: 7}, (_, b) => {
+  const c = b / 3 - 1;
+  return {c, cos: Math.cos(2 * c), sin: Math.sin(2 * c)};
+});
+// a hair of a filament, and the anther it carries
+const THREAD = Array.from({length: 56}, (_, a) => {
+  const s = a / 55;
+  return {s, bend: s ** 1.6, anther: 0.011 * smooth(0.950, 0.985, s)};
+});
+// the unit circle in a few steps; the first and the last one meet
+const ring = sides => Float64Array.from({length: 2 * sides}, (_, n) => {
+  const angle = Math.PI * (n & ~1) / (sides - 1);
+  return n & 1 ? Math.sin(angle) : Math.cos(angle);
+});
+const RING = {6: ring(6), 18: ring(18)};
+
+function floret(i, turn, opening) {
+  // one flower of the umbel: its axis, its up and its side
+  const heading = turn + i * 2 * Math.PI / FLORETS;
+  // buds stand together, then lean out like spokes
+  const rest = 0.26 + 0.14 * Math.sin(2.4 * i);
+  const lift = lerp(1.22, rest, smooth(0, 0.75, opening));
+  const axis = [Math.cos(lift) * Math.sin(heading), Math.sin(lift),
+                Math.cos(lift) * Math.cos(heading)];
+  const side = [Math.cos(heading), 0, -Math.sin(heading)];
+  return [axis, cross(axis, side), side];
+}
+
+function growTepals(P, at, turn, open, t) {
+  // six ribbons a flower, rolled back to meet the scape
+  const out = [0, 0, 0], across = [0, 0, 0];
+  const heading = [0, 0, 0], normal = [0, 0, 0];
+  for (let i = 0; i < FLORETS; i++) {
+    const [axis, up, side] = floret(i, turn, open[i]);
+    const grown = lerp(0.45, 1, open[i]);
+    for (let j = 0; j < TEPALS; j++) {
+      const around = j * Math.PI / 3 + 0.5 * i;
+      blend(out, up, Math.cos(around), side, Math.sin(around));
+      blend(across, side, Math.cos(around), up, -Math.sin(around));
+      // no two ribbons alike
+      const wild = Math.sin(12.9 * i + 78.2 * j);
+      const step = (0.70 + 0.05 * wild) / 48;
+      const breath = 0.05 * Math.sin(1.4 * t + 4 * wild);
+      const spine = blend([0, 0, 0], axis, 0.21, axis, 0);
+      for (let a = 0; a < 48; a++) {
+        const {s, bend, width} = RIBBON[a];
+        // a bud is a spindle; a flower rolls back past its throat
+        const bud = 0.30 - 0.66 * s;
+        const curl = 0.24 + (3.9 + 0.5 * wild) * bend + breath * s;
+        const roll = lerp(bud, curl, open[i]);
+        blend(heading, axis, Math.cos(roll), out, Math.sin(roll));
+        blend(normal, out, Math.cos(roll), axis, -Math.sin(roll));
+        blend(spine, spine, 1, heading, step);
+        // crisped margins: the edges wave, the midrib stays calm
+        const phase = 22 * s + 5 * wild + 0.8 * t;
+        const rise = Math.sin(phase), fall = Math.cos(phase);
+        for (let b = 0; b < 7; b++, at += 4) {
+          const {c, cos, sin} = ACROSS[b];
+          const wave = rise * cos + fall * sin;   // sin(phase + 2 c)
+          const keel = (0.018 * wave * open[i] - 0.010) * c * c;
+          const wide = c * width * grown;
+          P[at] = spine[0] + wide * across[0] + keel * normal[0];
+          P[at + 1] = spine[1] + wide * across[1] + keel * normal[1];
+          P[at + 2] = spine[2] + wide * across[2] + keel * normal[2];
+        }
+      }
+    }
+  }
+  return at;
+}
+
+function growThreads(P, at, turn, open, t) {
+  // six stamens and a style a flower: thrown out, then up
+  const start = [0, 0, 0], sky = [0, 0, 0];
+  const heading = [0, 0, 0], tip = [0, 0, 0];
+  for (let i = 0; i < FLORETS; i++) {
+    const [axis, up, side] = floret(i, turn, open[i]);
+    for (let j = 0; j < THREADS; j++) {
+      const around = j * Math.PI / 3 + 0.5 * i + Math.PI / 6;
+      // the six stamens fan out, the style runs straight
+      const fan = 0.20 * (j < 6) * lerp(0.3, 1, open[i]);
+      blend(start, up, Math.cos(around), side, Math.sin(around));
+      unit(blend(start, axis, 1, start, fan));
+      unit(blend(sky, [0, 1, 0], 1, start, -start[1]));
+      const wild = Math.sin(41.3 * i + 17.7 * j);
+      const reach = (1.12 + 0.08 * wild + 0.10 * (j == 6))
+        * lerp(0.28, 1, open[i]) / 56;
+      const swing = (1.25 + 0.22 * wild) * lerp(0.10, 1, open[i]);
+      const tremble = 0.012 * Math.sin(1.3 * t + 9 * wild);
+      blend(tip, axis, 0.21, axis, 0);
+      for (let a = 0; a < 56; a++) {
+        const {s, bend, anther} = THREAD[a];
+        // straight out of the throat, then every tip turns to the sky
+        const sweep = swing * bend;
+        blend(heading, start, Math.cos(sweep), sky, Math.sin(sweep));
+        blend(tip, tip, 1, heading, reach);
+        const shake = tremble * s * s;
+        PATH[3 * a] = tip[0] + shake * side[0];
+        PATH[3 * a + 1] = tip[1] + shake * side[1];
+        PATH[3 * a + 2] = tip[2] + shake * side[2];
+        GIRTH[a] = 0.0085 + anther * open[i];
+      }
+      at = tube(P, at, 56, 6, cross(start, sky));
+    }
+  }
+  return at;
+}
+
+function growPedicels(P, at, turn, open) {
+  // short green stalks, each ending in the swell of an ovary
+  for (let i = 0; i < FLORETS; i++) {
+    const [axis, , side] = floret(i, turn, open[i]);
+    for (let a = 0; a < 14; a++) {
+      const s = a / 13;
+      PATH[3 * a] = 0.225 * s * axis[0];
+      PATH[3 * a + 1] = 0.225 * s * axis[1];
+      PATH[3 * a + 2] = 0.225 * s * axis[2];
+      const swell = smooth(0.50, 0.80, s) * smooth(1.0, 0.86, s);
+      GIRTH[a] = 0.013 + 0.017 * swell;
+    }
+    at = tube(P, at, 14, 6, side);
+  }
+  return at;
+}
+
+function growScape(P, at, x, z, top, size) {
+  // a bare stalk: this lily flowers before it has leaves
+  for (let a = 0; a < 90; a++) {
+    const rise = a / 89;
+    // it leaves the ground at a lean and straightens as it climbs
+    const lean = 0.20 * (1 - rise) ** 2;
+    PATH[3 * a] = x - lean;
+    PATH[3 * a + 1] = lerp(FLOOR, top, rise);
+    PATH[3 * a + 2] = z + 0.4 * lean;
+    // thinner towards the top, then the swell under the umbel
+    const swell = 0.016 * smooth(0.95, 1.0, rise);
+    GIRTH[a] = size * (0.042 - 0.012 * rise + swell);
+  }
+  return tube(P, at, 90, 18, [0, 0, 1]);
+}
+
+function tube(P, at, count, sides, helper) {
+  // sweep a ring along PATH; the text will run along the tube
+  const along = [0, 0, 0], side = [0, 0, 0], other = [0, 0, 0];
+  const turn = RING[sides];
+  for (let a = 0; a < count; a++) {
+    const lo = 3 * Math.max(a - 1, 0);
+    const hi = 3 * Math.min(a + 1, count - 1);
+    along[0] = PATH[hi] - PATH[lo];
+    along[1] = PATH[hi + 1] - PATH[lo + 1];
+    along[2] = PATH[hi + 2] - PATH[lo + 2];
+    // a fixed direction across the path, so tubes never twist
+    unit(cross(unit(along), helper, side));
+    cross(along, side, other);
+    const x = PATH[3 * a], y = PATH[3 * a + 1], z = PATH[3 * a + 2];
+    for (let n = 0; n < sides; n++, at += 4) {
+      const c = GIRTH[a] * turn[2 * n], s = GIRTH[a] * turn[2 * n + 1];
+      P[at] = x + c * side[0] + s * other[0];
+      P[at + 1] = y + c * side[1] + s * other[1];
+      P[at + 2] = z + c * side[2] + s * other[2];
+    }
+  }
+  return at;
+}
+
+function plant(P, from, to, size, x, y, z, sway, top = y) {
+  // set a part in the ground; the wind takes each lily by the head
+  for (let at = from; at < to; at += 4) {
+    const height = P[at + 1] * size + y;
+    const lever = smooth(FLOOR, top + 0.8, height);
+    P[at] = P[at] * size + x + sway * lever * lever;
+    P[at + 1] = height;
+    P[at + 2] = P[at + 2] * size + z;
+  }
+}
+
+function pose(P, k, t) {
+  // one lily of the field at time t: each opens a little late
+  const [x, z, top, size, turn, late] = FIELD[k];
+  const bloom = smooth(4.4, 8.6, t - late);
+  // the seven florets of an umbel never open together
+  const open = ORDER.map(o => smooth(0, 0.72, bloom - 0.28 * o));
+  const sway = 0.035 * Math.sin(0.9 * t + 3 * x);
+  const [tepals, threads, pedicels, scapes] =
+    PARTS.map(part => 4 * (part.base + k * part.span));
+  // grow each part around the origin, then set it in the ground
+  let end = growTepals(P, tepals, turn, open, t);
+  plant(P, tepals, end, size, x, top, z, sway);
+  end = growThreads(P, threads, turn, open, t);
+  plant(P, threads, end, size, x, top, z, sway);
+  end = growPedicels(P, pedicels, turn, open);
+  plant(P, pedicels, end, size, x, top, z, sway);
+  end = growScape(P, scapes, x, z, top, size);
+  plant(P, scapes, end, 1, 0, 0, 0, sway, top);
+  return P;
+}
+
+function fields() {
+  // per point: when it is typed, how pale, how far the red must climb
+  const birth = new Float32Array(POINTS);
+  const tone = new Float32Array(POINTS), reach = new Float32Array(POINTS);
+  let at = 0;
+  for (const part of PARTS) for (const lily of FIELD) {
+    const late = lily[5], strands = part.each / FLORETS;
+    for (let sheet = 0; sheet < part.each; sheet++) {
+      const order = ORDER[Math.floor(sheet / strands)];
+      const strand = sheet % strands;
+      for (let a = 0; a < part.nu; a++) {
+        const s = a / (part.nu - 1);
+        for (let b = 0; b < part.nv; b++, at++) {
+          const c = Math.abs(2 * b / (part.nv - 1) - 1);
+          if (part.name == "tepals") {
+            const rim = smooth(0.45, 1, c) + 0.6 * smooth(0.8, 1, s);
+            birth[at] = late + 1.0 + 2.3 * order + 0.9 * s + 0.1 * c;
+            tone[at] = Math.min(0.03 + 0.24 * rim + 0.10 * s, 1);
+            reach[at] = 0.06 + 0.40 * s;
+          } else if (part.name == "threads") {
+            birth[at] = late + 3.6 + 1.4 * order + 1.1 * s + 0.04 * strand;
+            tone[at] = 0.10 + 0.85 * smooth(0.95, 0.985, s);
+            reach[at] = 0.06 + 0.94 * s;
+          } else if (part.name == "pedicels") {
+            birth[at] = late + 0.8 + 0.4 * s;
+            tone[at] = 0.35;
+          } else {
+            birth[at] = 0.5 * late - 1.60 + 1.7 * s;
+            tone[at] = 0.25;
+          }
+        }
+      }
+    }
+  }
+  return {birth, tone, reach};
+}
+
+function camera(t, yaw, pitch) {
+  // a slow walk around the field, rising as the flowers open
+  const turn = -0.42 + 0.80 * smooth(-3, 16, t)
+    + 0.07 * Math.sin(0.4 * t) + yaw;
+  const rise = lerp(0.05, 0.22, smooth(3, 11, t)) + pitch;
+  const far = lerp(8.4, 10.3, smooth(0.3, 4.6, t));
+  const aim = [0, lerp(-1.10, -0.26, smooth(0.2, 3.8, t)), -0.15];
+  const way = unit([Math.sin(turn), Math.tan(rise), Math.cos(turn)]);
+  return [blend([0, 0, 0], aim, 1, way, far), aim, far];
+}
+</script>
+
+<script type="x-shader/x-vertex" id="glyph.glsl">
+#version 300 es
+// One run of this program per letter: where it is, how it is lit,
+// which character it shows. The result is drawn as a small quad.
+precision highp float;
+precision highp int;
+precision highp sampler2D;
+
+const float PI = 3.14159265, FLIGHT = 0.95, WHITE = 2.6;
+
+in vec4 a_cell;   // first corner, points a column, how far along, how far up
+in vec4 a_type;   // height, character, part, second it is typed
+in vec4 a_life;   // seed, tone, second it lets go, column it is typed in
+in vec4 a_lily;   // reach, seconds late, light, second seed
+
+uniform sampler2D u_one, u_two, u_depth, u_shadow;
+uniform mat4 u_vp, u_light_vp;
+uniform vec3 u_eye, u_forward, u_right, u_up, u_key;
+uniform vec4 u_gain;      // key, ambient, rim, through
+uniform vec4 u_typed;     // the line being typed: x, y, pitch, depth
+uniform vec2 u_px;        // one render pixel in uv units
+uniform vec2 u_zed;       // turns the depth buffer back into distance
+uniform vec2 u_swap;
+uniform float u_time, u_end, u_focal, u_cell, u_expose;
+uniform vec3 u_palette[12];
+uniform float u_lift[4], u_dense[8], u_sparse[8], u_blend[5];
+
+out vec4 o_place;   // where, how large
+out vec4 o_text;    // the direction the line runs, character
+out vec4 o_base;    // the direction the line climbs
+out vec4 o_color;
+
+float ease(float a, float b, float x) {
+    float k = clamp((x - a) / (b - a), 0.0, 1.0);
+    return k * k * (3.0 - 2.0 * k);
+}
+
+float hash(float x) { return fract(sin(x * 91.345) * 47453.5453); }
+
+vec3 safe(vec3 v) { return v / max(length(v), 1e-9); }
+
+vec3 point(float i) {
+    // every lily is known at two moments; this is it in between
+    ivec2 at = ivec2(int(i + 0.5) % 512, int(i + 0.5) / 512);
+    vec4 one = texelFetch(u_one, at, 0), two = texelFetch(u_two, at, 0);
+    return mix(one.xyz, two.xyz, u_blend[int(one.w + 0.5)]);
+}
+
+float deep(vec2 uv) {
+    // distance from the eye to the nearest sheet at this pixel
+    return u_zed.x / (u_zed.y - textureLod(u_depth, uv, 0.0).r);
+}
+
+float shadow(vec3 p, vec3 n) {
+    vec4 q = u_light_vp * vec4(p + n * 0.03, 1.0);
+    vec3 s = q.xyz * 0.5 + 0.5;
+    float sum = 0.0;
+    for (int i = -1; i <= 1; i++) for (int j = -1; j <= 1; j++) {
+        vec2 o = vec2(float(i), float(j)) * 0.004;
+        sum += step(s.z - 0.006, textureLod(u_shadow, s.xy + o, 0.0).r);
+    }
+    return sum / 9.0;
+}
+
+float cavity(vec2 uv, float z, float radius, float turn) {
+    // screen-space occlusion around one character
+    float sum = 0.0;
+    for (int i = 0; i < 10; i++) {
+        float a = float(i) * 2.39996 + turn;
+        float r = sqrt((float(i) + 0.5) / 10.0);
+        vec2 o = vec2(cos(a), sin(a)) * r * radius;
+        float gap = z - deep(uv + o * u_px);
+        sum += smoothstep(0.03, 0.18, gap) * (1.0 - smoothstep(0.5, 1.4, gap));
+    }
+    return 1.0 - sum / 10.0;
+}
+
+vec3 curl(vec3 p, float t) {
+    // cheap divergence-free wind used for loose characters
+    return vec3(sin(1.7 * p.y + t) + cos(2.3 * p.z - t),
+                sin(1.9 * p.z + t) + cos(1.5 * p.x + t),
+                sin(2.1 * p.x - t) + cos(1.8 * p.y + t));
+}
+
+vec2 bleed(float t, float reach, float late, float seed) {
+    // white until the red arrives: it climbs out of the throat
+    float arrive = 7.0 + late + 2.3 * reach + 0.30 * seed;
+    float red = ease(-0.10, 0.40, t - arrive);
+    // the front itself burns for a moment
+    float front = (t - arrive - 0.10) / 0.17;
+    float burn = exp(-front * front);
+    // every letter starts as bone and ends as blood
+    return vec2(red, burn);
+}
+
+float pulse(float t, float reach, float late) {
+    // once it is red the field has a heartbeat: two strokes
+    float beat = mod(t - 10.6 - 0.5 * late - 0.45 * reach, 1.7);
+    float lub = (beat - 0.20) / 0.085;
+    float dub = (beat - 0.50) / 0.10;
+    float both = exp(-lub * lub) + 0.65 * exp(-dub * dub);
+    // the far lilies answer half a beat late
+    return both * ease(10.4, 11.0, t - 0.5 * late);
+}
+
+vec4 drift(float age, vec3 home, vec3 normal, float seed, float t) {
+    // detach: a letter peels off, rises and dissolves
+    float a = max(age, 0.0);
+    vec3 push = normal * (0.25 * a + 0.05 * a * a);
+    vec3 rise = vec3(0.0, 0.16, 0.0) * pow(a, 1.5);
+    vec3 wind = 0.10 * a * curl(home * 1.6 + seed * 3.0, 0.6 * t);
+    float alpha = age > 0.0 ? ease(3.4, 1.2, age) : 1.0;
+    return vec4(home + push + rise + wind, alpha);
+}
+
+float leave(float reach, float part, float height, float seed) {
+    // the end: the tips go first, then the scapes from the top down
+    float tips = 0.9 * (1.0 - reach);
+    float stalks = 1.0 + 1.2 * ease(0.4, -3.4, height);
+    float order = part < 1.5 ? tips : stalks;
+    // no two letters let go in the same instant
+    return u_end + order + 0.5 * seed;
+}
+
+void main() {
+    float t = u_time, seed = a_life.x, part = a_type.z;
+    float k = clamp((t - a_type.w) / FLIGHT, 0.0, 1.0);
+    gl_Position = vec4(0.0);
+    o_place = o_text = o_base = o_color = vec4(0.0);
+    if (k <= 0.0) return;
+
+    // its place on the sheet, between four points
+    float i = a_cell.x, n = a_cell.y;
+    vec3 p00 = point(i), p01 = point(i + 1.0);
+    vec3 p10 = point(i + n), p11 = point(i + n + 1.0);
+    vec3 home = mix(mix(p00, p01, a_cell.w), mix(p10, p11, a_cell.w), a_cell.z);
+    vec3 T = safe(mix(p10 - p00, p11 - p01, a_cell.w));
+    vec3 N = safe(cross(T, mix(p01 - p00, p11 - p10, a_cell.z)));
+
+    // fly from the line being typed to that place
+    float glide = 1.0 - pow(1.0 - k, 3.0);
+    float arc = sin(PI * k) * (0.02 + 0.14 * seed);
+    vec3 near = home + 0.13 * curl(home * 1.3 + seed * 9.0, t);
+    vec3 ray = u_forward + u_typed.y * u_up
+        + (u_typed.x + a_life.w * u_typed.z) * u_right;
+    // one in five crosses the screen, the rest condense nearby
+    vec3 start = seed < 0.2 ? u_eye + ray * u_typed.w : near;
+    vec3 pos = mix(start, home, glide);
+    pos += arc * curl(home * 1.3 + seed * 2.0, t);
+    float alpha = ease(0.0, 0.3, k)
+        * mix(seed < 0.2 ? 0.40 : 0.03, 1.0, pow(k, 7.0));
+
+    // embers leave and come home; at the end everything leaves
+    float end = leave(a_lily.x, part, home.y, seed);
+    float last = min(t, end);
+    float age = last > a_life.z ? mod(last - a_life.z, 5.6) : -1.0;
+    bool over = t > end;
+    if (over) age = (age > 0.0 && age < 3.5 ? age : 0.0) + t - end;
+    bool away = over || (age > 0.0 && age < 3.5);
+    vec4 gone = drift(age, pos, N, seed, t);
+    if (away) pos = gone.xyz;
+    alpha *= !over && age > 3.5 ? ease(3.6, 4.3, age) : gone.w;
+    float loose = away ? ease(0.0, 0.5, age) : 1.0 - ease(0.7, 1.0, k);
+
+    vec3 V = normalize(u_eye - pos);
+    if (dot(N, V) < 0.0) { N = -N; T = -T; }     // never mirrored
+    float facing = dot(N, V);
+    vec4 clip = u_vp * vec4(pos, 1.0);
+    vec2 uv = clip.xy / clip.w * 0.5 + 0.5;
+    float z = dot(pos - u_eye, u_forward);
+    if (max(abs(uv.x - 0.5), abs(uv.y - 0.5)) > 0.56) return;
+
+    // whole characters are hidden, never cut
+    float seen = 0.0, span = a_type.x * u_focal / z * 0.32;
+    for (int a = -1; a <= 1; a++) for (int b = -1; b <= 1; b++) {
+        float d = deep(uv + vec2(float(a), float(b)) * span * u_px);
+        seen += step(z - 0.009 - 0.016 * (1.0 - facing), d);
+    }
+    alpha *= smoothstep(3.5, 7.0, seen) * smoothstep(0.02, 0.22, facing + loose);
+    if (alpha < 0.004) return;       // unseen: no light is spent on it
+
+    // white, then the red front, then the heartbeat
+    float tone = a_life.y, gain = u_lift[int(part)] * a_lily.z;
+    if (part < 1.5) {
+        vec2 dye = bleed(t, a_lily.x, a_lily.y, a_lily.w);
+        float awake = mix(0.34, 1.0, ease(4.6, 8.0, t - a_lily.y));
+        float beat = pulse(t, a_lily.x, a_lily.y);
+        tone = mix(WHITE, tone, dye.x);
+        gain *= awake * (1.0 + 1.3 * dye.y + 0.55 * beat);
+    }
+    gain *= ease(-3.4, -2.6, home.y);       // the ground is dark
+    // let go, the hidden letters show too: each gives less light,
+    // and least at the crowded heart of a flower
+    float crowd = part < 2.5 ? mix(0.3, 1.0, ease(0.0, 0.55, a_lily.x)) : 1.0;
+    if (over) gain *= mix(1.0, 0.24 * crowd, loose);
+
+    // lie on the surface, leaning slightly towards the reader
+    vec3 N2 = normalize(mix(N, V, mix(0.38, 0.85, loose)));
+    vec3 T2 = normalize(T - N2 * dot(T, N2));
+    vec3 B2 = cross(N2, T2);
+
+    // one light sample per character
+    vec3 L = normalize(u_key);
+    float nl = dot(N, L);
+    float sh = shadow(pos, N * sign(nl));
+    float ao = cavity(uv, z, 0.17 * u_focal / z, seed * 6.2832);
+    float key = max(nl, 0.0) * sh
+        + u_gain.w * max(-nl, 0.0) * (0.4 + 0.6 * sh);
+    float rim = pow(max(1.0 - facing, 0.0), 2.5) * (0.35 + 0.65 * sh);
+    float lit = (u_gain.y + u_gain.x * key + u_gain.z * rim)
+        * mix(0.26, 1.0, ao * ao);
+    lit = mix(lit, 0.70, loose);
+
+    // shimmer and rare re-typed characters
+    float flick = sin(t * (1.5 + 3.0 * seed) + seed * 80.0);
+    float spark = pow(max(flick, 0.0), 24.0) * step(0.86, hash(seed * 7.0));
+    float ch = a_type.y;
+    int pick = min(int(hash(seed * 3.1) * 8.0), 7);
+    if (loose < 0.5) {
+        if (lit > 1.02 && seed > u_swap.x) ch = u_dense[pick];
+        if (lit < 0.20 && seed > u_swap.y) ch = u_sparse[pick];
+    }
+    float tick = floor(t * 9.0 + seed * 9.0);
+    if (hash(tick * 0.17 + seed * 13.0) > 0.985)
+        ch = 1.0 + floor(hash(tick + seed) * 93.0);
+
+    int m = int(part) * 3;
+    vec3 body = mix(u_palette[m + 1], u_palette[m + 2], max(tone, 0.0));
+    vec3 color = mix(u_palette[m], body, smoothstep(0.05, 0.75, lit));
+    color *= 0.30 + 1.05 * lit;
+    float grey = dot(color, vec3(0.33)) * 1.5;
+    color = mix(color, vec3(grey), 0.22 * smoothstep(0.9, 1.5, lit));
+    // rows seen edge-on overlap: share their light
+    color *= mix(clamp(facing * 1.5, 0.30, 1.0), 1.0, loose);
+    color *= gain * (1.0 + 1.6 * spark);
+
+    float size = a_type.x * u_cell * mix(0.92, 1.10, smoothstep(0.2, 1.1, lit));
+    o_place = vec4(pos + V * 0.012, size);
+    o_text = vec4(T2, ch);
+    o_base = vec4(B2, 0.0);
+    o_color = vec4(color * alpha * u_expose, alpha);
+}
+</script>
+
+<script type="x-shader/x-vertex" id="sheet.vert">
+#version 300 es
+// The dark sheets under the letters: they hide what lies behind.
+precision highp float;
+precision highp int;
+precision highp sampler2D;
+in vec3 a_info;    // second it is typed, part, reach
+uniform sampler2D u_one, u_two;
+uniform mat4 u_vp;
+uniform float u_time, u_end, u_blend[5];
+out vec3 v_pos;
+out float v_solid;
+flat out int v_part;
+
+float ease(float a, float b, float x) {
+    float k = clamp((x - a) / (b - a), 0.0, 1.0);
+    return k * k * (3.0 - 2.0 * k);
+}
+
+void main() {
+    ivec2 at = ivec2(gl_VertexID % 512, gl_VertexID / 512);
+    vec4 one = texelFetch(u_one, at, 0), two = texelFetch(u_two, at, 0);
+    vec3 p = mix(one.xyz, two.xyz, u_blend[int(one.w + 0.5)]);
+    float order = a_info.y < 1.5 ? 0.9 * (1.0 - a_info.z)
+                                 : 1.0 + 1.2 * ease(0.4, -3.4, p.y);
+    v_solid = ease(0.45, 0.80, u_time - a_info.x)
+            * ease(0.7, 0.2, u_time - u_end - order);
+    v_part = int(a_info.y);
+    v_pos = p;
+    gl_Position = u_vp * vec4(p, 1.0);
+}
+</script>
+
+<script type="x-shader/x-fragment" id="sheet.frag">
+#version 300 es
+precision highp float;
+precision highp int;
+uniform vec3 u_palette[12];
+uniform vec3 u_key;
+uniform float u_fill, u_expose;
+in vec3 v_pos;
+in float v_solid;
+flat in int v_part;
+out vec4 f_tint;
+void main() {
+    if (v_solid < 0.5) discard;
+    vec3 n = normalize(cross(dFdx(v_pos), dFdy(v_pos)));
+    float l = 0.25 + 0.75 * abs(dot(n, normalize(u_key)));
+    f_tint = vec4(u_palette[v_part * 3] * u_fill * l * u_expose, 1.0);
+}
+</script>
+
+<script type="x-shader/x-fragment" id="caster.frag">
+#version 300 es
+precision highp float;
+in float v_solid;
+void main() { if (v_solid < 0.5) discard; }
+</script>
+
+<script type="x-shader/x-fragment" id="nothing.frag">
+#version 300 es
+precision highp float;
+void main() {}
+</script>
+
+<script type="x-shader/x-vertex" id="ink.vert">
+#version 300 es
+// Every letter is one small quad lying on its surface.
+precision highp float;
+precision highp int;
+in vec4 i_place, i_text, i_base, i_color;
+uniform mat4 u_vp;
+out vec2 v_uv;
+flat out float v_layer;
+flat out vec3 v_color;
+void main() {
+    vec2 corner = vec2(float(gl_VertexID & 1), float(gl_VertexID >> 1)) - 0.5;
+    corner *= vec2(0.54, 0.94);     // the part of its cell a letter can ink
+    vec3 across = i_text.xyz * corner.x + i_base.xyz * corner.y;
+    vec4 at = u_vp * vec4(i_place.xyz + across * i_place.w, 1.0);
+    gl_Position = i_place.w > 0.0 ? at : vec4(2.0, 2.0, 2.0, 1.0);
+    v_uv = vec2(corner.x + 0.5, 0.5 - corner.y);
+    v_layer = i_text.w;
+    v_color = i_color.rgb;
+}
+</script>
+
+<script type="x-shader/x-fragment" id="ink.frag">
+#version 300 es
+precision highp float;
+precision highp sampler2DArray;
+uniform sampler2DArray u_atlas;
+in vec2 v_uv;
+flat in float v_layer;
+flat in vec3 v_color;
+out vec4 f_color;
+void main() {
+    float ink = texture(u_atlas, vec3(v_uv, v_layer), -0.6).r;
+    f_color = vec4(v_color * ink, 1.0);
+}
+</script>
+
+<script type="x-shader/x-vertex" id="screen.vert">
+#version 300 es
+precision highp float;
+out vec2 uv;
+void main() {
+    uv = vec2(float(gl_VertexID & 1), float(gl_VertexID >> 1));
+    gl_Position = vec4(uv * 2.0 - 1.0, 0.0, 1.0);
+}
+</script>
+
+<script type="x-shader/x-fragment" id="down.frag">
+#version 300 es
+precision highp float;
+uniform sampler2D u_src;
+uniform vec2 u_px;
+uniform float u_knee, u_reach;
+in vec2 uv;
+out vec4 f;
+void main() {
+    bool first = u_knee > 0.01;      // from the scene: five taps will do
+    vec3 c = texture(u_src, uv).rgb * (first ? 0.5 : 0.2);
+    for (int i = 0; i < 4; i++) {
+        vec2 s = vec2(float(i % 2 * 2 - 1), float(i / 2 * 2 - 1)) * u_reach;
+        c += texture(u_src, uv + s * u_px).rgb * 0.125;
+        if (!first)
+            c += texture(u_src, uv + s * u_px * vec2(2.0, 0.6)).rgb * 0.075;
+    }
+    float m = max(c.r, max(c.g, c.b));
+    f = vec4(c * smoothstep(0.0, u_knee, m), 1.0);
+}
+</script>
+
+<script type="x-shader/x-fragment" id="up.frag">
+#version 300 es
+precision highp float;
+uniform sampler2D u_src;
+uniform vec2 u_px;
+uniform float u_mix;
+in vec2 uv;
+out vec4 f;
+void main() {
+    vec3 c = vec3(0.0);
+    for (int i = -1; i <= 1; i++) for (int j = -1; j <= 1; j++)
+        c += texture(u_src, uv + vec2(float(i), float(j)) * u_px).rgb
+             * float((2 - abs(i)) * (2 - abs(j))) / 16.0;
+    f = vec4(c * u_mix, 1.0);
+}
+</script>
+
+<script type="x-shader/x-fragment" id="final.frag">
+#version 300 es
+precision highp float;
+uniform sampler2D u_scene, u_bloom;
+uniform vec2 u_px;
+uniform float u_glow, u_time, u_expose, u_super;
+in vec2 uv;
+out vec4 f;
+float hash(vec2 p) {
+    vec3 q = fract(vec3(p.xyx) * 0.1031);
+    q += dot(q, q.yzx + 33.33);
+    return fract((q.x + q.y) * q.z);
+}
+void main() {
+    vec3 c = vec3(0.0);
+    if (u_super > 1.05) {            // the scene is larger: average it down
+        for (int i = 0; i < 4; i++) {
+            vec2 o = vec2(float(i % 2), float(i / 2)) - 0.5;
+            c += texture(u_scene, uv + o * 0.5 * u_px).rgb * 0.25;
+        }
+    } else c = texture(u_scene, uv).rgb;
+    c += texture(u_bloom, uv).rgb * u_glow;
+    c /= u_expose;
+    float m = max(c.r, max(c.g, c.b));
+    c *= m < 0.7 ? 1.0 : (0.7 + 0.3 * (1.0 - exp(-(m - 0.7) / 0.3))) / m;
+    vec2 at = gl_FragCoord.xy + fract(u_time) * 61.7;
+    float n = hash(at) + hash(at + 19.19) - 1.0;
+    f = vec4(c + n / 255.0 * smoothstep(0.0, 0.01, m), 1.0);
+}
+</script>
+
+<script id="engine.js">
+// The engine: typeset the finished flowers once; then, every frame,
+// move the points, light each letter on the GPU and draw them all.
+const START = -1.6, BUILT = 15, END = 19.5, FADE = 6.3, REST = 11;
+const STEP = 1 / 12;     // seconds between two poses of a lily
+const ADVANCE = 0.66;    // character width / height
+const LEADING = 0.86;    // row pitch / height
+const FLIGHT = 0.95;     // seconds from the typed line to the surface
+const CELL = 72;         // one character of the atlas, in pixels
+const LENS = 4158.2;     // focal length of the reference frame
+const FRAME = [1080, 1305];
+const KEY = [-0.50, 0.95, 0.70];          // direction towards the light
+const GAIN = [1.05, 0.44, 0.70, 0.45];    // key, ambient, rim, through
+const DENSE = "@#%&$8WM", SPARSE = "+=<>{}[]";
+const $ = id => document.getElementById(id);
+const clamp = (x, a, b) => Math.min(Math.max(x, a), b);
+const canvas = $("view");
+
+// ---- the code this page quotes: its own ---------------------------------
+const SOURCES = {};
+for (const id of ["lily.js", "glyph.glsl", "engine.js"])
+  SOURCES[id] = $(id).textContent.replace(/^\n/, "").split("\n");
+
+function quote(file, name) {
+  // the lines of one function of this page, and where it starts
+  const lines = SOURCES[file];
+  const head = new RegExp("^(function|float|vec[234]|void) " + name + "\\(");
+  const first = lines.findIndex(line => head.test(line));
+  if (first < 0) throw new Error("no function " + name + " in " + file);
+  let depth = 0, last = first - 1;
+  do {
+    last++;
+    for (const c of lines[last]) depth += (c == "{") - (c == "}");
+  } while (depth > 0 && last < lines.length - 1);
+  return {file, name, lines, first: first + 1, count: last - first + 1};
+}
+
+const cues = CUES.map(([start, file, name, status]) =>
+  ({start, status, ...quote(file, name)}));
+const clock = {t: START, end: END, playing: true, last: 0, seen: 0};
+
+function cueAt(t) {
+  // the active cue and its progress from 0 to 1
+  let index = 0;
+  cues.forEach((cue, i) => { if (t >= cue.start) index = i; });
+  const next = cues[index + 1];
+  const end = next ? next.start : clock.end + FADE;
+  const k = (t - cues[index].start) / (end - cues[index].start);
+  return [index, clamp(k, 0, 1)];
+}
+
+function lineAt(t) {
+  // the cue and the number of the line being typed at time t
+  const [index, k] = cueAt(t);
+  const {lines, first, count} = cues[index];
+  const line = Math.min(k * 1.06, 1) * (count - 1);
+  let n = first + Math.round(Math.floor(line) + smooth(0.55, 1, line % 1));
+  while (n > first && lines[n - 1].replace(/ /g, "").length < 6) n--;
+  return [index, n, line];
+}
+
+// ---- typesetting ---------------------------------------------------------
+function mulberry(seed) {
+  return () => {
+    seed = seed + 0x6D2B79F5 | 0;
+    let x = Math.imul(seed ^ seed >>> 15, 1 | seed);
+    x = x + Math.imul(x ^ x >>> 7, 61 | x) ^ x;
+    return ((x ^ x >>> 14) >>> 0) / 4294967296;
+  };
+}
+
+function gradient(F, nu, nv, stride) {
+  // central differences along a sheet (stride nv) or up it (stride 1)
+  const G = new Float64Array(F.length);
+  for (let u = 0; u < nu; u++) for (let v = 0; v < nv; v++) {
+    const i = u * nv + v;
+    const low = stride == 1 ? v > 0 : u > 0;
+    const high = stride == 1 ? v < nv - 1 : u < nu - 1;
+    const a = i - low * stride, b = i + high * stride;
+    for (let k = 0; k < 3; k++)
+      G[3 * i + k] = (F[3 * b + k] - F[3 * a + k]) / (low + high);
+  }
+  return G;
+}
+
+function curvature(X, nu, nv) {
+  // how fast the surface turns per unit of length, at every point
+  const du = gradient(X, nu, nv, nv), dv = gradient(X, nu, nv, 1);
+  const N = new Float64Array(X.length), n = [0, 0, 0];
+  for (let i = 0; i < X.length; i += 3) {
+    n[0] = du[i + 1] * dv[i + 2] - du[i + 2] * dv[i + 1];
+    n[1] = du[i + 2] * dv[i] - du[i] * dv[i + 2];
+    n[2] = du[i] * dv[i + 1] - du[i + 1] * dv[i];
+    N.set(unit(n), i);
+  }
+  const turnU = gradient(N, nu, nv, nv), turnV = gradient(N, nu, nv, 1);
+  const size = (F, i) => Math.sqrt(
+    F[i] * F[i] + F[i + 1] * F[i + 1] + F[i + 2] * F[i + 2]);
+  const bend = new Float64Array(nu * nv);
+  for (let i = 0; i < bend.length; i++)
+    bend[i] = size(turnU, 3 * i) / Math.max(size(du, 3 * i), 1e-3)
+            + size(turnV, 3 * i) / Math.max(size(dv, 3 * i), 1e-3);
+  return bend;
+}
+
+function sample(walk, x) {
+  // the fractional index at which a growing list reaches x
+  let i = 0;
+  while (i < walk.length - 2 && walk[i + 1] < x) i++;
+  const gap = walk[i + 1] - walk[i];
+  return i + (gap > 0 ? clamp((x - walk[i]) / gap, 0, 1) : 0);
+}
+
+function mixAt(list, u) {
+  // a list read between two of its entries
+  const i = Math.min(Math.floor(u), list.length - 2);
+  return lerp(list[i], list[i + 1], u - i);
+}
+
+function layText(X, nu, nv, size, bend, thin) {
+  // typeset one curved sheet: lines of letters follow its rows
+  const far = (i, j) => Math.hypot(
+    X[i] - X[j], X[i + 1] - X[j + 1], X[i + 2] - X[j + 2]);
+  // arc length up the sheet: how many rows fit on it?
+  const rise = new Float64Array(nv), fit = new Float64Array(nu * nv);
+  for (let v = 1; v < nv; v++) {
+    let most = 0;
+    for (let u = 0; u < nu; u++) {
+      const step = far(3 * (u * nv + v - 1), 3 * (u * nv + v));
+      fit[u * nv + v] = fit[u * nv + v - 1] + step;
+      most = Math.max(most, step);
+    }
+    rise[v] = rise[v - 1] + most;
+  }
+  const tall = rise[nv - 1];
+  const rows = Math.max(Math.floor(tall / (size * LEADING)), 2);
+  let roomy = 1 / (size * LEADING);
+  // hair-thin tubes keep every one of their rows
+  const widest = fit.reduce((a, b) => Math.max(a, b), 1e-6) * roomy;
+  if (thin) roomy *= Math.max(rows / widest, 1);
+  const letters = [], line = new Float64Array(nu * 3);
+  const pack = new Float64Array(nu), walk = new Float64Array(nu);
+  let below = new Float64Array(nu);
+  for (let row = 0; row < rows; row++) {
+    const v = sample(rise, (row + 0.5) / rows * tall);
+    const j = Math.min(Math.floor(v), nv - 2), f = v - j;
+    const here = new Float64Array(nu);
+    for (let u = 0; u < nu; u++) {
+      const i = u * nv + j;
+      for (let k = 0; k < 3; k++)
+        line[3 * u + k] = lerp(X[3 * i + k], X[3 * i + 3 + k], f);
+      // tight curves receive more, smaller characters
+      pack[u] = 1 + 0.35 * smooth(2, 14, bend[i]);
+      here[u] = lerp(fit[i], fit[i + 1], f) * roomy + 0.5;
+      const run = u && Math.hypot(line[3 * u] - line[3 * u - 3],
+        line[3 * u + 1] - line[3 * u - 2], line[3 * u + 2] - line[3 * u - 1]);
+      if (u) walk[u] = walk[u - 1] + run * (pack[u] + pack[u - 1]) / 2;
+    }
+    const count = Math.floor(walk[nu - 1] / (size * ADVANCE));
+    if (count < 1) continue;
+    for (let n = 0; n < count; n++) {
+      const u = sample(walk, (n + 0.5) / count * walk[nu - 1]);
+      // where the sheet narrows, skip rows instead of overlapping
+      const room = Math.floor(mixAt(here, u));
+      if (room > Math.floor(mixAt(below, u)))
+        letters.push(u, v, size / mixAt(pack, u), row);
+    }
+    below = here;
+  }
+  return letters;
+}
+
+function typeset() {
+  // cover the finished flowers with letters, then schedule them
+  const P = POSES[0];
+  FIELD.forEach((_, k) => pose(P, k, REST));
+  const {birth, tone, reach} = fields();
+  const random = mulberry(7), glyphs = [];
+  let rowBase = 0;
+  PARTS.forEach((part, index) => {
+    const {nu, nv} = part, X = new Float64Array(nu * nv * 3);
+    for (let sheet = 0; sheet < part.each * FIELD.length; sheet++) {
+      const base = part.base + sheet * nu * nv;
+      for (let i = 0; i < nu * nv; i++)
+        for (let k = 0; k < 3; k++) X[3 * i + k] = P[4 * (base + i) + k];
+      const bend = curvature(X, nu, nv);
+      const letters = layText(X, nu, nv, part.glyph, bend, part.thin);
+      const lily = FIELD[Math.floor(sheet / part.each)];
+      let rows = -1;
+      for (let n = 0; n < letters.length; n += 4) {
+        const u = letters[n], v = letters[n + 1], row = letters[n + 3];
+        const iu = Math.floor(u), iv = Math.floor(v);
+        const fu = u - iu, fv = v - iv, i = base + iu * nv + iv;
+        const gather = field => lerp(lerp(field[i], field[i + 1], fv),
+          lerp(field[i + nv], field[i + nv + 1], fv), fu);
+        const seed = random();
+        glyphs.push({
+          i, nv, fu, fv, seed, part: index, scale: letters[n + 2],
+          row: rowBase + row, birth: gather(birth) + 0.22 * seed,
+          tone: gather(tone), reach: gather(reach),
+          late: lily[5], light: lily[6], height: P[4 * i + 1]});
+        rows = Math.max(rows, row);
+      }
+      rowBase += rows + 1;
+    }
+  });
+  // each row quotes the line of code active when it is typed
+  for (let a = 0, b; a < glyphs.length; a = b) {
+    for (b = a; b < glyphs.length && glyphs[b].row == glyphs[a].row; b++);
+    const times = glyphs.slice(a, b).map(g => g.birth).sort((x, y) => x - y);
+    const moment = (times[times.length >> 1] + times[times.length - 1 >> 1]) / 2;
+    const [index, n] = lineAt(Math.max(moment, 0));
+    const line = cues[index].lines[n - 1];
+    const columns = [...line].map((c, i) => i).filter(i => line[i] != " ");
+    const string = PARTS[glyphs[a].part].chars
+      || columns.map(i => line[i]).join("") || "#";
+    for (let g = a; g < b; g++) {
+      const pick = (g - a) % string.length;
+      glyphs[g].char = clamp(string.charCodeAt(pick) - 32, 0, 94);
+      glyphs[g].column = columns.length ? columns[pick % columns.length] : 0;
+    }
+  }
+  // a few red letters become embers; every letter knows when it leaves
+  for (const g of glyphs) {
+    g.second = random();
+    const when = lerp(10.0, 14.4, random());
+    const free = random() < 0.07 && g.part < 2;
+    g.release = free ? when + 0.5 * g.late : 1e9;
+    g.exit = 0.5 * g.seed + (g.part < 2 ? 0.9 * (1 - g.reach)
+      : 1.0 + 1.2 * smooth(0.4, -3.4, g.height));
+  }
+  // in the order they are typed, so a frame only touches the born
+  glyphs.sort((a, b) => a.birth - b.birth);
+  const data = new Float32Array(glyphs.length * 16);
+  glyphs.forEach((g, n) => data.set([
+    g.i, g.nv, g.fu, g.fv, g.scale, g.char, g.part, g.birth,
+    g.seed, g.tone, g.release, g.column,
+    g.reach, g.late, g.light, g.second], 16 * n));
+  // the sheets under the letters: per point, and their triangles
+  const info = new Float32Array(POINTS * 3), index = [];
+  // (they only hide and cast shadows, so every few points will do)
+  const some = (count, step) => [...Array(count).keys()]
+    .filter(i => i % step == 0 || i == count - 1);
+  for (const part of PARTS) {
+    const {nu, nv} = part, sheets = part.each * FIELD.length;
+    for (let i = part.base; i < part.base + sheets * nu * nv; i++)
+      info.set([birth[i], PARTS.indexOf(part), reach[i]], 3 * i);
+    const us = some(nu, part.coarse[0]), vs = some(nv, part.coarse[1]);
+    for (let sheet = 0; sheet < sheets; sheet++)
+      for (let u = 1; u < us.length; u++) for (let v = 1; v < vs.length; v++) {
+        const at = (a, b) => part.base + (sheet * nu + us[a]) * nv + vs[b];
+        index.push(at(u - 1, v - 1), at(u, v - 1), at(u, v),
+                   at(u - 1, v - 1), at(u, v), at(u - 1, v));
+      }
+  }
+  return {
+    count: glyphs.length, data, info, index: new Uint32Array(index),
+    births: Float32Array.from(glyphs, g => g.birth),
+    exits: Float32Array.from(glyphs, g => g.exit).sort()};
+}
+
+function count(sorted, x) {
+  // how many entries of a sorted list lie below x
+  let a = 0, b = sorted.length;
+  while (a < b) {
+    const mid = a + b >> 1;
+    if (sorted[mid] < x) a = mid + 1; else b = mid;
+  }
+  return a;
+}
+
+async function inkAtlas() {
+  // every printable character, drawn once into its own layer
+  const size = CELL / 1.3, font = `700 ${size}px "DejaVu Sans Mono"`;
+  await document.fonts.load(font).catch(() => 0);
+  const pad = document.createElement("canvas");
+  pad.width = pad.height = CELL;
+  const pen = pad.getContext("2d", {willReadFrequently: true});
+  pen.font = font + ", monospace";
+  pen.fillStyle = "#fff";
+  const left = (CELL - pen.measureText("0").width) / 2;
+  const base = (CELL - 1.164 * size) / 2 + 0.928 * size;
+  const ink = new Uint8Array(96 * CELL * CELL);
+  for (let i = 0; i < 95; i++) {
+    pen.clearRect(0, 0, CELL, CELL);
+    pen.fillText(String.fromCharCode(32 + i), left, base);
+    const drawn = pen.getImageData(0, 0, CELL, CELL).data;
+    for (let p = 0; p < CELL * CELL; p++)
+      ink[i * CELL * CELL + p] = drawn[4 * p + 3];
+  }
+  return ink;
+}
+
+// ---- the GPU ---------------------------------------------------------------
+let gl, HDR, text, ink, light, palette;
+let points, shadow, atlas, scene, depth, chain = [];
+let keys = [];                     // per lily: which two poses are loaded
+const blend5 = new Float32Array(FIELD.length);
+let sheetArray, typeArray, inkArray, blankArray, placed, feedback;
+const programs = {}, frames = {};
+// how large the scene is drawn next to the canvas, and how that is going
+const quality = {scale: 1, fresh: true, strong: false, every: 1, turn: 0,
+                 gpu: 0, heard: 0, beat: 0, gaps: new Float32Array(64),
+                 noted: 0, frames: 0, spent: 0, over: 0, calm: 0, fast: 0,
+                 dull: 0, patience: 12, tried: 0, frame: 0, timer: null,
+                 asked: []};
+let COLOR;                         // the format light is added up in
+const view = {yaw: 0, pitch: 0, zoom: 1, x: 0, y: 0};
+const typed = {x: 0, y: 0, pitch: 8};     // the typed line, in canvas pixels
+
+function link(vertex, fragment, inputs, outputs) {
+  const program = gl.createProgram();
+  for (const [kind, id] of [[gl.VERTEX_SHADER, vertex],
+                            [gl.FRAGMENT_SHADER, fragment]]) {
+    const shader = gl.createShader(kind);
+    gl.shaderSource(shader, $(id).textContent.trim());
+    gl.compileShader(shader);
+    if (!gl.getShaderParameter(shader, gl.COMPILE_STATUS))
+      throw new Error(id + ": " + gl.getShaderInfoLog(shader));
+    gl.attachShader(program, shader);
+  }
+  inputs.forEach((name, i) => gl.bindAttribLocation(program, i, name));
+  if (outputs)
+    gl.transformFeedbackVaryings(program, outputs, gl.INTERLEAVED_ATTRIBS);
+  gl.linkProgram(program);
+  if (!gl.getProgramParameter(program, gl.LINK_STATUS))
+    throw new Error(vertex + ": " + gl.getProgramInfoLog(program));
+  // one sender per uniform, whatever its type
+  const send = {};
+  const uniforms = gl.getProgramParameter(program, gl.ACTIVE_UNIFORMS);
+  for (let i = 0; i < uniforms; i++) {
+    const info = gl.getActiveUniform(program, i);
+    const at = gl.getUniformLocation(program, info.name);
+    send[info.name.replace("[0]", "")] = {
+      [gl.FLOAT]: v => info.size > 1 ? gl.uniform1fv(at, v)
+                                     : gl.uniform1f(at, v),
+      [gl.FLOAT_VEC2]: v => gl.uniform2fv(at, v),
+      [gl.FLOAT_VEC3]: v => gl.uniform3fv(at, v),
+      [gl.FLOAT_VEC4]: v => gl.uniform4fv(at, v),
+      [gl.FLOAT_MAT4]: v => gl.uniformMatrix4fv(at, false, v),
+      [gl.SAMPLER_2D]: v => gl.uniform1i(at, v),
+      [gl.SAMPLER_2D_ARRAY]: v => gl.uniform1i(at, v)}[info.type];
+  }
+  return {program, send};
+}
+
+function use(shader, values) {
+  gl.useProgram(shader.program);
+  for (const name in values)
+    if (shader.send[name]) shader.send[name](values[name]);
+}
+
+function surface(width, height, kind) {
+  // a texture to draw into or read from
+  const [inner, format, type, filter] = {
+    color: [...COLOR, gl.LINEAR],
+    depth: [gl.DEPTH_COMPONENT24, gl.DEPTH_COMPONENT, gl.UNSIGNED_INT,
+            gl.NEAREST],
+    points: [gl.RGBA32F, gl.RGBA, gl.FLOAT, gl.NEAREST]}[kind];
+  const texture = gl.createTexture();
+  gl.activeTexture(gl.TEXTURE7);
+  gl.bindTexture(gl.TEXTURE_2D, texture);
+  gl.texImage2D(gl.TEXTURE_2D, 0, inner, width, height, 0, format, type, null);
+  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, filter);
+  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, filter);
+  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+  return {texture, width, height};
+}
+
+function target(color, depth) {
+  const frame = gl.createFramebuffer();
+  gl.bindFramebuffer(gl.FRAMEBUFFER, frame);
+  if (color) gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0,
+                                     gl.TEXTURE_2D, color.texture, 0);
+  else { gl.drawBuffers([gl.NONE]); gl.readBuffer(gl.NONE); }
+  if (depth) gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.DEPTH_ATTACHMENT,
+                                     gl.TEXTURE_2D, depth.texture, 0);
+  return frame;
+}
+
+function bind(unit, surface, kind = gl.TEXTURE_2D) {
+  gl.activeTexture(gl.TEXTURE0 + unit);
+  gl.bindTexture(kind, surface.texture);
+}
+
+function setup() {
+  gl = canvas.getContext("webgl2", {
+    alpha: false, antialias: false, depth: false, stencil: false,
+    powerPreference: "high-performance"});
+  if (!gl) throw new Error(
+    "This piece needs WebGL 2, which this browser does not offer.");
+  const full = gl.getExtension("EXT_color_buffer_float");
+  HDR = !!(full || gl.getExtension("EXT_color_buffer_half_float"));
+  // light adds up past white: small floats where the card can draw to them
+  COLOR = full ? [gl.R11F_G11F_B10F, gl.RGB, gl.HALF_FLOAT]
+        : HDR ? [gl.RGBA16F, gl.RGBA, gl.HALF_FLOAT]
+        : [gl.RGBA8, gl.RGBA, gl.UNSIGNED_BYTE];
+  quality.timer = gl.getExtension("EXT_disjoint_timer_query_webgl2");
+  quality.asked = [];
+  // a dedicated graphics card can afford the scene at twice the size
+  const who = gl.getExtension("WEBGL_debug_renderer_info");
+  const card = who ? gl.getParameter(who.UNMASKED_RENDERER_WEBGL) : "";
+  quality.strong = matchMedia("(pointer: fine)").matches
+    && /NVIDIA|GeForce|Radeon (RX|Pro)|Arc\(TM\)|Apple M\d/i.test(card);
+  quality.fresh = true;
+  const quad = [];
+  programs.sheet = link("sheet.vert", "sheet.frag", ["a_info"]);
+  programs.caster = link("sheet.vert", "caster.frag", ["a_info"]);
+  programs.glyph = link("glyph.glsl", "nothing.frag",
+    ["a_cell", "a_type", "a_life", "a_lily"],
+    ["o_place", "o_text", "o_base", "o_color"]);
+  programs.ink = link("ink.vert", "ink.frag",
+    ["i_place", "i_text", "i_base", "i_color"]);
+  programs.down = link("screen.vert", "down.frag", quad);
+  programs.up = link("screen.vert", "up.frag", quad);
+  programs.final = link("screen.vert", "final.frag", quad);
+
+  points = [surface(WIDE, TALL, "points"), surface(WIDE, TALL, "points")];
+  points.forEach((one, slot) => {
+    bind(slot ? 6 : 0, one);
+    gl.texSubImage2D(gl.TEXTURE_2D, 0, 0, 0, WIDE, TALL, gl.RGBA, gl.FLOAT,
+                     POSES[slot]);
+  });
+  keys = FIELD.map(() => [NaN, NaN]);
+  shadow = surface(1024, 1024, "depth");
+  frames.shadow = target(null, shadow);
+  atlas = {texture: gl.createTexture()};
+  bind(3, atlas, gl.TEXTURE_2D_ARRAY);
+  gl.pixelStorei(gl.UNPACK_ALIGNMENT, 1);
+  gl.texImage3D(gl.TEXTURE_2D_ARRAY, 0, gl.R8, CELL, CELL, 96, 0,
+                gl.RED, gl.UNSIGNED_BYTE, ink);
+  gl.generateMipmap(gl.TEXTURE_2D_ARRAY);
+  gl.texParameteri(gl.TEXTURE_2D_ARRAY, gl.TEXTURE_MIN_FILTER,
+                   gl.LINEAR_MIPMAP_LINEAR);
+  gl.texParameteri(gl.TEXTURE_2D_ARRAY, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+  gl.texParameteri(gl.TEXTURE_2D_ARRAY, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+  const sharp = gl.getExtension("EXT_texture_filter_anisotropic");
+  if (sharp) gl.texParameterf(gl.TEXTURE_2D_ARRAY,
+                              sharp.TEXTURE_MAX_ANISOTROPY_EXT, 4);
+
+  // the sheets: what never changes about each point, and the triangles
+  sheetArray = gl.createVertexArray();
+  gl.bindVertexArray(sheetArray);
+  gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+  gl.bufferData(gl.ARRAY_BUFFER, text.info, gl.STATIC_DRAW);
+  gl.enableVertexAttribArray(0);
+  gl.vertexAttribPointer(0, 3, gl.FLOAT, false, 0, 0);
+  gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, gl.createBuffer());
+  gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, text.index, gl.STATIC_DRAW);
+  // the letters: what never changes, then what the GPU works out
+  typeArray = gl.createVertexArray();
+  gl.bindVertexArray(typeArray);
+  gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+  gl.bufferData(gl.ARRAY_BUFFER, text.data, gl.STATIC_DRAW);
+  for (let i = 0; i < 4; i++) {
+    gl.enableVertexAttribArray(i);
+    gl.vertexAttribPointer(i, 4, gl.FLOAT, false, 64, 16 * i);
+  }
+  inkArray = gl.createVertexArray();
+  gl.bindVertexArray(inkArray);
+  placed = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, placed);
+  gl.bufferData(gl.ARRAY_BUFFER, text.count * 64, gl.DYNAMIC_COPY);
+  for (let i = 0; i < 4; i++) {
+    gl.enableVertexAttribArray(i);
+    gl.vertexAttribPointer(i, 4, gl.FLOAT, false, 64, 16 * i);
+    gl.vertexAttribDivisor(i, 1);
+  }
+  blankArray = gl.createVertexArray();
+  gl.bindVertexArray(null);
+  gl.bindBuffer(gl.ARRAY_BUFFER, null);
+  feedback = gl.createTransformFeedback();
+
+  // an orthographic view from the key light, for the shadow map
+  const d = unit([...KEY]), right = unit(cross([0, 1, 0], d));
+  const rows = [right, cross(d, right), d.map(v => -v / 2)];
+  const aim = [0, -0.6, -1.6], span = 3.7;
+  light = new Float32Array(16);
+  rows.forEach((row, r) => {
+    for (let c = 0; c < 3; c++) light[4 * c + r] = row[c] / span;
+    light[12 + r] = -(row[0] * aim[0] + row[1] * aim[1] + row[2] * aim[2]) / span;
+  });
+  light[15] = 1;
+  palette = new Float32Array([...PETAL, ...PETAL, ...STALK, ...STALK]);
+  gl.clearColor(0, 0, 0, 1);
+  scene = depth = null;
+  chain = [];
+}
+
+function allocate(width, height) {
+  // the scene, drawn larger or smaller than the canvas, and its glow
+  for (const old of [scene, depth, ...chain])
+    if (old) gl.deleteTexture(old.texture);
+  for (const old of [frames.sheet, frames.scene, ...chain.map(c => c.frame)])
+    if (old) gl.deleteFramebuffer(old);
+  scene = surface(width, height, "color");
+  depth = surface(width, height, "depth");
+  frames.sheet = target(scene, depth);
+  frames.scene = target(scene);
+  chain = [];
+  let w = canvas.width, h = canvas.height;
+  for (let i = 0; i < 7; i++) {
+    w = Math.max(w >> 1, 2); h = Math.max(h >> 1, 2);
+    const level = surface(w, h, "color");
+    level.frame = target(level);
+    chain.push(level);
+  }
+}
+
+function look(t) {
+  // the camera of this frame and everything the shaders ask of it
+  const [eye, aim, far] = camera(t, view.yaw, view.pitch);
+  const forward = unit(blend([0, 0, 0], aim, 1, eye, -1));
+  const right = unit(cross(forward, [0, 1, 0]));
+  const up = cross(right, forward);
+  const w = scene.width, h = scene.height;
+  const focal = LENS * view.zoom * Math.min(w / FRAME[0], h / FRAME[1]);
+  const dot = (p, q) => p[0] * q[0] + p[1] * q[1] + p[2] * q[2];
+  const rows = [[...right, -dot(right, eye)], [...up, -dot(up, eye)],
+                [...forward.map(v => -v), dot(forward, eye)]];
+  const near = 0.5, back = 40;
+  const matrix = new Float32Array(16);
+  for (let c = 0; c < 4; c++) {
+    matrix[4 * c] = 2 * focal / w * rows[0][c] - view.x * rows[2][c];
+    matrix[4 * c + 1] = 2 * focal / h * rows[1][c] - view.y * rows[2][c];
+    matrix[4 * c + 2] = (back + near) / (near - back) * rows[2][c];
+    matrix[4 * c + 3] = -rows[2][c];
+  }
+  matrix[14] += 2 * back * near / (near - back);
+  // the typed line, as slopes from the optical centre
+  const line = [(typed.x - w / 2 * (1 + view.x)) / focal,
+                (h / 2 * (1 - view.y) - typed.y) / focal,
+                typed.pitch / focal, far];
+  const zed = [back * near / (back - near), back / (back - near)];
+  return {eye, forward, right, up, focal, matrix, line, zed};
+}
+
+function keyframes(t) {
+  // Each lily is worked out twelve times a second, one lily a frame;
+  // the GPU draws every frame somewhere between its last two poses.
+  FIELD.forEach((_, k) => {
+    const phase = STEP * k / FIELD.length, key = keys[k];
+    const n = Math.floor((t - phase) / STEP);
+    for (const want of [n, n + 1]) {
+      if (key.includes(want)) continue;
+      // overwrite whichever of the two poses is no longer needed
+      const slot = key[0] == n || key[0] == n + 1 ? 1 : 0;
+      key[slot] = want;
+      pose(POSES[slot], k, want * STEP + phase);
+      bind(slot ? 6 : 0, points[slot]);
+      for (const part of PARTS) {
+        const first = part.base + k * part.span;
+        const row = Math.floor(first / WIDE);
+        const rows = Math.floor((first + part.span - 1) / WIDE) - row + 1;
+        gl.texSubImage2D(gl.TEXTURE_2D, 0, 0, row, WIDE, rows, gl.RGBA,
+                         gl.FLOAT, POSES[slot], row * WIDE * 4);
+      }
+    }
+    const along = (t - phase) / STEP - n;
+    blend5[k] = key[1] == n + 1 ? along : 1 - along;
+  });
+}
+
+function castShadows(t) {
+  gl.bindFramebuffer(gl.FRAMEBUFFER, frames.shadow);
+  gl.viewport(0, 0, shadow.width, shadow.height);
+  gl.enable(gl.DEPTH_TEST);
+  gl.clear(gl.DEPTH_BUFFER_BIT);
+  use(programs.caster, {u_one: 0, u_two: 6, u_blend: blend5, u_vp: light,
+                        u_time: t, u_end: clock.end});
+  gl.bindVertexArray(sheetArray);
+  gl.drawElements(gl.TRIANGLES, text.index.length, gl.UNSIGNED_INT, 0);
+  gl.disable(gl.DEPTH_TEST);
+}
+
+function drawSheets(cam, t) {
+  // dark sheets hide whatever lies behind the characters
+  gl.bindFramebuffer(gl.FRAMEBUFFER, frames.sheet);
+  gl.viewport(0, 0, scene.width, scene.height);
+  gl.enable(gl.DEPTH_TEST);
+  gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
+  use(programs.sheet, {u_one: 0, u_two: 6, u_blend: blend5,
+                       u_vp: cam.matrix, u_time: t, u_end: clock.end,
+                       u_key: KEY, u_palette: palette, u_fill: 0.16,
+                       u_expose: HDR ? 1 : 0.5});
+  gl.bindVertexArray(sheetArray);
+  gl.drawElements(gl.TRIANGLES, text.index.length, gl.UNSIGNED_INT, 0);
+  gl.disable(gl.DEPTH_TEST);
+}
+
+function placeLetters(cam, t, born) {
+  // position, orient and light every letter that has been typed
+  gl.bindFramebuffer(gl.FRAMEBUFFER, frames.scene);
+  bind(1, depth);
+  bind(2, shadow);
+  use(programs.glyph, {
+    u_one: 0, u_two: 6, u_blend: blend5, u_depth: 1, u_shadow: 2,
+    u_vp: cam.matrix, u_light_vp: light, u_eye: cam.eye,
+    u_forward: cam.forward, u_right: cam.right, u_up: cam.up,
+    u_key: KEY, u_gain: GAIN, u_typed: cam.line, u_zed: cam.zed,
+    u_swap: [0.62, -1], u_px: [1 / scene.width, 1 / scene.height],
+    u_time: t, u_end: clock.end, u_focal: cam.focal, u_cell: 1.3,
+    u_expose: HDR ? 1 : 0.5, u_palette: palette,
+    u_lift: PARTS.map(part => part.lift),
+    u_dense: [...DENSE].map(c => c.charCodeAt(0) - 32),
+    u_sparse: [...SPARSE].map(c => c.charCodeAt(0) - 32)});
+  gl.bindVertexArray(typeArray);
+  gl.bindTransformFeedback(gl.TRANSFORM_FEEDBACK, feedback);
+  gl.bindBufferBase(gl.TRANSFORM_FEEDBACK_BUFFER, 0, placed);
+  gl.enable(gl.RASTERIZER_DISCARD);
+  gl.beginTransformFeedback(gl.POINTS);
+  gl.drawArrays(gl.POINTS, 0, born);
+  gl.endTransformFeedback();
+  gl.disable(gl.RASTERIZER_DISCARD);
+  gl.bindBufferBase(gl.TRANSFORM_FEEDBACK_BUFFER, 0, null);
+  gl.bindTransformFeedback(gl.TRANSFORM_FEEDBACK, null);
+}
+
+function drawLetters(cam, born) {
+  // one draw call: a small quad of ink for each of them
+  gl.enable(gl.BLEND);
+  gl.blendFunc(gl.ONE, gl.ONE);
+  bind(3, atlas, gl.TEXTURE_2D_ARRAY);
+  use(programs.ink, {u_atlas: 3, u_vp: cam.matrix});
+  gl.bindVertexArray(inkArray);
+  gl.drawArraysInstanced(gl.TRIANGLE_STRIP, 0, 4, born);
+  gl.disable(gl.BLEND);
+}
+
+function bloom() {
+  // progressive blur down and back up a chain of textures
+  gl.bindVertexArray(blankArray);
+  let source = scene;
+  chain.forEach((level, i) => {
+    gl.bindFramebuffer(gl.FRAMEBUFFER, level.frame);
+    gl.viewport(0, 0, level.width, level.height);
+    bind(5, source);
+    use(programs.down, {u_src: 5, u_knee: i ? 1e-5 : 0.25,
+                        u_reach: source.width / level.width / 2,
+                        u_px: [1 / source.width, 1 / source.height]});
+    gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+    source = level;
+  });
+  gl.enable(gl.BLEND);
+  for (let i = chain.length - 1; i > 0; i--) {
+    const small = chain[i], large = chain[i - 1];
+    gl.bindFramebuffer(gl.FRAMEBUFFER, large.frame);
+    gl.viewport(0, 0, large.width, large.height);
+    bind(5, small);
+    use(programs.up, {u_src: 5, u_mix: 0.95,
+                      u_px: [1 / small.width, 1 / small.height]});
+    gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+  }
+  gl.disable(gl.BLEND);
+  return chain[0];
+}
+
+function composite(glow, t) {
+  gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+  gl.viewport(0, 0, canvas.width, canvas.height);
+  bind(4, scene);
+  bind(5, glow);
+  use(programs.final, {u_scene: 4, u_bloom: 5, u_glow: 0.22, u_time: t,
+                       u_expose: HDR ? 1 : 0.5, u_super: quality.scale,
+                       u_px: [1 / canvas.width, 1 / canvas.height]});
+  gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+}
+
+function renderFrame(t) {
+  // one frame: points in, lit letters out
+  const cam = look(t);
+  const born = count(text.births, t);
+  // move the points of the field and hand them to the GPU
+  keyframes(t);
+  // what the light cannot reach (every other frame will do) ...
+  if (!clock.playing || ++quality.frame % 2) castShadows(t);
+  // ... and what the eye cannot see
+  drawSheets(cam, t);
+  // light each letter once, then draw them all as quads of ink
+  if (born) placeLetters(cam, t, born);
+  if (born) drawLetters(cam, born);
+  // glow, tone curve and a little grain
+  composite(bloom(), t);
+  return born;
+}
+
+function timed(t) {
+  // draw a frame and ask the graphics card how long it really took
+  const ext = quality.timer;
+  const query = ext && quality.asked.length < 4 ? gl.createQuery() : null;
+  if (query) gl.beginQuery(ext.TIME_ELAPSED_EXT, query);
+  renderFrame(t);
+  if (query) {
+    gl.endQuery(ext.TIME_ELAPSED_EXT);
+    quality.asked.push(query);
+  }
+  const first = quality.asked[0];
+  if (first && gl.getQueryParameter(first, gl.QUERY_RESULT_AVAILABLE)) {
+    const ms = gl.getQueryParameter(first, gl.QUERY_RESULT) / 1e6;
+    const fair = !gl.getParameter(ext.GPU_DISJOINT_EXT) && ms < 100;
+    // the first frames after a change of size say little: skip them
+    if (fair && ++quality.heard > 8)
+      quality.gpu = quality.gpu ? lerp(quality.gpu, ms, 0.1) : ms;
+    gl.deleteQuery(quality.asked.shift());
+  }
+}
+
+function tune(gap) {
+  // Sharpness is kept. A card that cannot fill every beat of a fast
+  // screen draws on every second or third one, steadily, which reads as
+  // smooth where a missed beat now and then reads as stutter. Only when
+  // that is not enough is the scene drawn smaller.
+  const q = quality, was = q.scale;
+  if (gap < 100) {
+    q.spent += gap;
+    q.frames++;
+  }
+  if (q.frames < 48) return;
+  // the beat of the screen: the short side of the gaps between its frames
+  const gaps = Array.from(q.gaps).filter(g => g > 0).sort((a, b) => a - b);
+  const seen = gaps[gaps.length >> 2] || q.beat;
+  q.fast = seen < 0.87 * q.beat ? q.fast + 1 : 0;
+  q.dull = q.every > 1 && seen > 1.3 * q.beat ? q.dull + 1 : 0;
+  if (q.fast > 1 || q.dull > 2) {
+    q.beat = seen;                       // another screen: start over
+    q.every = 1;
+    q.fast = q.dull = q.over = q.calm = 0;
+  } else if (Math.abs(seen - q.beat) < 0.13 * q.beat)
+    q.beat = lerp(q.beat, seen, 0.2);
+  const beat = q.beat, late = q.spent / q.frames / (q.every * beat);
+  q.frames = q.spent = 0;
+  if (late > 1.12) {
+    q.calm = 0;
+    if (++q.over < 2) return;
+    q.over = 0;
+    // a step up that failed is not tried again for twice as long
+    if (q.tried) q.patience = Math.min(q.patience * 2, 200);
+    q.tried = 0;
+    const dense = devicePixelRatio >= 2 ? 0.75 : 1;
+    if ((q.every + 1) * beat <= 21) q.every++;
+    else if (was > 1) q.scale = Math.max(was - 0.5, 1);
+    else if (was > dense) q.scale = dense;
+    else if ((q.every + 1) * beat <= 34) q.every++;
+    else q.scale = Math.max(was * 0.85, 0.75);
+  } else {
+    q.over = 0;
+    q.tried = Math.max(q.tried - 1, 0);
+    // after a long calm, and if the card says it has time, try a beat less
+    const spare = !q.timer || (q.gpu && q.gpu < 0.6 * (q.every - 1) * beat);
+    if (++q.calm >= q.patience && q.every > 1 && spare) {
+      q.every--;
+      q.calm = 0;
+      q.tried = 6;
+    }
+  }
+  if (q.scale == was) return;
+  q.gpu = q.heard = 0;
+  fit();
+}
+
+// ---- the panel -------------------------------------------------------------
+const shown = {cue: -1, line: -1, column: -1, blend: -1, bar: "", count: -1,
+               frame: -1, pin: 0, row: 22, left: 0, ch: 8, slots: 30};
+const SYNTAX = new RegExp([
+  "(//.*$)", "(\"[^\"]*\")", "(\\b\\d[\\d.]*\\b)",
+  "(\\b(?:function|const|let|for|of|if|else|return|while|continue"
+    + "|float|vec[234]|bool|int|void)\\b)",
+  "(\\b[A-Za-z_]\\w*(?=\\())", "[&<]"].join("|"), "g");
+
+function paint(line) {
+  // one line of code, coloured by what each word is
+  return line.replace(SYNTAX, (found, comment, string, number, word, call) => {
+    const kind = comment ? "c" : string ? "s" : number ? "n"
+               : word ? "k" : call ? "f" : "";
+    const safe = found.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+    return kind ? `<span class="${kind}">${safe}</span>` : safe;
+  });
+}
+
+// each cue shows its function inside its file: dimmer lines around it
+for (const cue of cues) {
+  cue.top = Math.max(cue.first - 28, 1);
+  const end = Math.min(cue.first + cue.count + 28, cue.lines.length);
+  cue.html = cue.lines.slice(cue.top - 1, end).map((line, i) => {
+    const n = cue.top + i;
+    const inside = n >= cue.first && n < cue.first + cue.count;
+    return `<div class="row${inside ? "" : " far"}"><i>${n}</i>`
+      + paint(line) + "</div>";
+  }).join("");
+}
+
+function layout() {
+  // sizes that follow the window
+  const style = getComputedStyle(document.documentElement);
+  const pad = parseFloat(style.getPropertyValue("--pad"));
+  const code = $("code").getBoundingClientRect();
+  const box = canvas.getBoundingClientRect();
+  shown.row = parseFloat(style.getPropertyValue("--row"));
+  shown.ch = $("probe").lastElementChild.getBoundingClientRect().width / 40;
+  shown.left = pad + 6 * shown.ch;
+  const rows = Math.floor(code.height * 0.42 / shown.row);
+  shown.pin = Math.max(rows, 1) * shown.row;
+  $("band").style.top = $("cursor").style.top = shown.pin + "px";
+  // where the typed line sits, measured from the canvas, in its pixels
+  const ratio = scene.width / Math.max(box.width, 1);
+  typed.x = (code.left - box.left + shown.left + shown.ch / 2) * ratio;
+  typed.y = (code.top - box.top + shown.pin + shown.row / 2) * ratio;
+  typed.pitch = shown.ch * ratio;
+  const fits = Math.floor(($("foot").clientWidth - 2 * pad) / shown.ch) - 38;
+  shown.slots = clamp(fits, 8, 30);
+  shown.line = shown.column = shown.frame = -1;
+  shown.bar = "";
+}
+
+function showPanel(t, landed) {
+  const [index, n, line] = lineAt(t);
+  const cue = cues[index], lines = $("lines"), cursor = $("cursor");
+  if (index != shown.cue) {
+    $("file").textContent = cue.file;
+    $("func").textContent = "> " + cue.name + "()";
+    $("state").textContent = cue.status;
+    lines.innerHTML = cue.html;
+    lines.style.transition = "none";
+    shown.cue = index;
+    shown.line = -1;
+  }
+  if (n != shown.line) {
+    const at = n - cue.top;
+    const lit = lines.querySelector(".on");
+    if (lit) lit.classList.remove("on");
+    if (lines.children[at]) lines.children[at].classList.add("on");
+    lines.style.transform = `translateY(${shown.pin - at * shown.row}px)`;
+    if (lines.style.transition) {
+      lines.offsetHeight;                 // jump, do not slide, to a new cue
+      lines.style.transition = "";
+    }
+    shown.line = n;
+    shown.column = -1;
+  }
+  // the cursor rides its line and shows the character under it
+  const code = cue.lines[n - 1];
+  const column = Math.floor((line + 0.225) % 1 * (code.length + 1));
+  if (column != shown.column) {
+    cursor.textContent = code[column] || " ";
+    cursor.style.transform =
+      `translateX(${shown.left + column * shown.ch}px)`;
+    shown.column = column;
+  }
+  // the foot of the panel counts in frames of film, thirty a second
+  const frame = Math.round((t - START) * 30);
+  if (frame != shown.frame) {
+    shown.frame = frame;
+    const done = clamp((t - START) / (BUILT - START), 0, 1);
+    const full = Math.round(done * shown.slots);
+    const bar = "#".repeat(full) + ".".repeat(shown.slots - full);
+    if (bar != shown.bar) $("bar").textContent = shown.bar = bar;
+    $("frame").textContent = "frame " + String(frame).padStart(4, "0");
+    if (landed != shown.count) {
+      shown.count = landed;
+      $("count").textContent = landed.toLocaleString("en-US") + " / "
+        + text.count.toLocaleString("en-US") + " glyphs";
+    }
+    if (!scrubbing) $("scrub").value = done * 1000;
+    $("scrub").style.setProperty("--played", (done * 100).toFixed(1) + "%");
+  }
+  // the panel bleeds with the flowers, and pales again as they leave
+  const red = smooth(7.5, 8.7, t)
+    * (1 - smooth(clock.end + 0.8, clock.end + 3.4, t));
+  const step = Math.round(red * 64);
+  if (step == shown.blend) return;
+  shown.blend = step;
+  for (const name in BONE) {
+    const c = BONE[name].map((v, i) =>
+      Math.round(lerp(v, BLOOD[name][i], step / 64)));
+    document.documentElement.style.setProperty("--" + name, `rgb(${c})`);
+  }
+}
+
+// ---- sound: off until asked for --------------------------------------------
+const sound = {
+  on: false, owed: 0, keyed: 0, landed: 0,
+  start() {
+    const ctx = this.ctx = new AudioContext();
+    this.out = ctx.createGain();
+    this.out.gain.value = 0;
+    this.out.connect(ctx.destination);
+    // a low drone under the red: three saws through a soft filter
+    this.drone = ctx.createGain();
+    this.drone.gain.value = 0;
+    const soft = ctx.createBiquadFilter();
+    soft.type = "lowpass";
+    soft.frequency.value = 210;
+    for (const pitch of [55, 55.5, 82.4]) {
+      const voice = ctx.createOscillator();
+      voice.type = "sawtooth";
+      voice.frequency.value = pitch;
+      voice.connect(soft);
+      voice.start();
+    }
+    soft.connect(this.drone).connect(this.out);
+    // one second of noise: the keys, and the red front
+    this.noise = ctx.createBuffer(1, ctx.sampleRate, ctx.sampleRate);
+    const samples = this.noise.getChannelData(0);
+    for (let i = 0; i < samples.length; i++)
+      samples[i] = Math.random() * 2 - 1;
+  },
+  toggle() {
+    if (!this.ctx) this.start();
+    this.on = !this.on;
+    if (this.on) this.ctx.resume();
+    this.out.gain.setTargetAtTime(this.on ? 0.9 : 0, this.ctx.currentTime, 0.05);
+    $("sound").setAttribute("aria-pressed", this.on);
+  },
+  hiss(pitch, level, length, sweep) {
+    // a band of noise: short for a key, long and rising for the front
+    const now = this.ctx.currentTime;
+    const source = this.ctx.createBufferSource();
+    const band = this.ctx.createBiquadFilter();
+    const gain = this.ctx.createGain();
+    source.buffer = this.noise;
+    source.loop = true;
+    band.type = "bandpass";
+    band.Q.value = sweep > 1 ? 1.1 : 2.5;
+    band.frequency.setValueAtTime(pitch, now);
+    band.frequency.exponentialRampToValueAtTime(pitch * sweep, now + length);
+    gain.gain.setValueAtTime(0.0001, now);
+    gain.gain.linearRampToValueAtTime(
+      level, now + (sweep > 1 ? length * 0.4 : 0.002));
+    gain.gain.exponentialRampToValueAtTime(0.0001, now + length);
+    source.connect(band).connect(gain).connect(this.out);
+    source.start(now, Math.random() * 0.9);
+    source.stop(now + length + 0.05);
+  },
+  thump(pitch, level, wait) {
+    // one stroke of the heart
+    const at = this.ctx.currentTime + wait;
+    const voice = this.ctx.createOscillator(), gain = this.ctx.createGain();
+    voice.type = "triangle";
+    voice.frequency.setValueAtTime(pitch, at);
+    voice.frequency.exponentialRampToValueAtTime(pitch * 0.5, at + 0.2);
+    gain.gain.setValueAtTime(0.0001, at);
+    gain.gain.exponentialRampToValueAtTime(level, at + 0.012);
+    gain.gain.exponentialRampToValueAtTime(0.0001, at + 0.32);
+    voice.connect(gain).connect(this.out);
+    voice.start(at);
+    voice.stop(at + 0.35);
+  },
+  frame(from, to, landed) {
+    const fresh = Math.max(landed - this.landed, 0);
+    this.landed = landed;
+    if (!this.on || to < from) return;
+    const now = this.ctx.currentTime;
+    // keys: the faster the letters land, the denser the rattle
+    this.owed = Math.min(this.owed + fresh / 260, 2);
+    if (this.owed >= 1 && now - this.keyed > 0.038) {
+      this.owed -= 1;
+      this.keyed = now;
+      this.hiss(1700 + 2600 * Math.random(),
+                0.05 + 0.05 * Math.random(), 0.03, 1);
+    }
+    if (from < 7.5 && to >= 7.5) this.hiss(240, 0.16, 3.2, 9);
+    const red = smooth(7.4, 9.8, to)
+      * (1 - smooth(clock.end + 0.5, clock.end + 4.5, to));
+    this.drone.gain.setTargetAtTime(0.13 * red, now, 0.3);
+    // the heartbeat of the shader, made audible
+    const beat = x => Math.floor((x - 10.8) / 1.7);
+    if (to > 10.7 && to < clock.end + 1.2 && beat(to) > beat(from)) {
+      this.thump(104, 0.5, 0);
+      this.thump(84, 0.33, 0.30);
+    }
+  }};
+
+// ---- the window, the hands, the clock ---------------------------------------
+let ready = false, dirty = true, scrubbing = false, touched = -1e9;
+
+function fit() {
+  // a canvas as sharp as the screen; the scene behind it may be larger
+  const box = canvas.getBoundingClientRect();
+  const ratio = Math.min(devicePixelRatio || 1,
+    Math.sqrt(4e6 / Math.max(box.width * box.height, 1)));
+  const cw = Math.max(Math.round(box.width * ratio), 16);
+  const ch = Math.max(Math.round(box.height * ratio), 16);
+  if (cw != canvas.width || ch != canvas.height) {
+    canvas.width = cw;
+    canvas.height = ch;
+  }
+  // a strong card starts at twice the size, a weak one at the screen's
+  const most = Math.min(2, Math.sqrt(8.3e6 / (cw * ch)));
+  if (quality.fresh) quality.scale = quality.strong ? most : 1;
+  quality.scale = Math.min(quality.scale, most);
+  quality.fresh = false;
+  const w = Math.round(cw * quality.scale), h = Math.round(ch * quality.scale);
+  const glow = chain[0] && chain[0].width == Math.max(cw >> 1, 2)
+    && chain[0].height == Math.max(ch >> 1, 2);
+  if (!scene || scene.width != w || scene.height != h || !glow) allocate(w, h);
+  layout();
+  // draw at once: a resized canvas is blank until something is drawn
+  if (ready) draw();
+}
+
+function play(on) {
+  clock.playing = on;
+  $("play").setAttribute("aria-pressed", on);
+  $("play").setAttribute("aria-label", on ? "Pause" : "Play");
+}
+
+function zoom(by, x, y) {
+  // towards the pointer: what is under it stays under it
+  const box = canvas.getBoundingClientRect();
+  const cx = 2 * (x - box.left) / box.width - 1;
+  const cy = 1 - 2 * (y - box.top) / box.height;
+  const next = clamp(view.zoom * by, 1, 6), ratio = next / view.zoom;
+  view.x = clamp(cx - (cx - view.x) * ratio, 1 - next, next - 1);
+  view.y = clamp(cy - (cy - view.y) * ratio, 1 - next, next - 1);
+  view.zoom = next;
+}
+
+function controls() {
+  const pointers = new Map(), tap = {at: -1e9, x: 0, y: 0};
+  let pinch = 0;
+  const wake = () => {
+    touched = performance.now();
+    $("hint").classList.add("seen");
+    dirty = true;
+  };
+  const turn = (dx, dy) => {
+    view.yaw = clamp(view.yaw - dx * 0.006 / view.zoom, -1.5, 1.5);
+    view.pitch = clamp(view.pitch + dy * 0.004 / view.zoom, -0.2, 0.9);
+  };
+  canvas.addEventListener("pointerdown", e => {
+    canvas.setPointerCapture(e.pointerId);
+    pointers.set(e.pointerId, [e.clientX, e.clientY]);
+    pinch = 0;
+    // a second tap in the same place resets the view, as a double click does
+    const near = Math.hypot(e.clientX - tap.x, e.clientY - tap.y) < 32;
+    if (e.pointerType != "mouse" && e.timeStamp - tap.at < 320 && near) {
+      home();
+      wake();
+    }
+    Object.assign(tap, {at: e.timeStamp, x: e.clientX, y: e.clientY});
+  });
+  canvas.addEventListener("pointermove", e => {
+    const was = pointers.get(e.pointerId);
+    if (!was) return;
+    pointers.set(e.pointerId, [e.clientX, e.clientY]);
+    const [a, b] = [...pointers.values()];
+    if (b) {
+      const gap = Math.hypot(a[0] - b[0], a[1] - b[1]);
+      if (pinch) zoom(gap / pinch, (a[0] + b[0]) / 2, (a[1] + b[1]) / 2);
+      pinch = gap;
+    } else turn(e.clientX - was[0], e.clientY - was[1]);
+    wake();
+  });
+  for (const name of ["pointerup", "pointercancel"])
+    canvas.addEventListener(name, e => {
+      pointers.delete(e.pointerId);
+      pinch = 0;
+    });
+  canvas.addEventListener("wheel", e => {
+    e.preventDefault();
+    zoom(Math.exp(-e.deltaY * 0.0015), e.clientX, e.clientY);
+    wake();
+  }, {passive: false});
+  const home = () => Object.assign(view, {yaw: 0, pitch: 0, zoom: 1, x: 0, y: 0});
+  canvas.addEventListener("dblclick", () => { home(); wake(); });
+  const again = () => {
+    clock.t = START;
+    clock.end = END;
+    play(true);
+  };
+  $("play").addEventListener("click", () => play(!clock.playing));
+  $("again").addEventListener("click", again);
+  $("sound").addEventListener("click", () => sound.toggle());
+  const scrub = $("scrub");
+  scrub.addEventListener("input", () => {
+    clock.t = lerp(START, BUILT, scrub.value / 1000);
+    clock.end = END;
+    dirty = true;
+  });
+  scrub.addEventListener("pointerdown", () => { scrubbing = true; });
+  addEventListener("pointerup", () => { scrubbing = false; });
+  addEventListener("keydown", e => {
+    const on = e.target.tagName;
+    if (on == "INPUT" || e.metaKey || e.ctrlKey || e.altKey) return;
+    const step = {ArrowLeft: [14, 0], ArrowRight: [-14, 0],
+                  ArrowUp: [0, 14], ArrowDown: [0, -14]}[e.key];
+    if (e.key == " " && on != "BUTTON") play(!clock.playing);
+    else if (e.key == "r") again();
+    else if (e.key == "0") home();
+    else if (e.key == "+" || e.key == "=") zoom(1.2, innerWidth / 2, 0);
+    else if (e.key == "-") zoom(1 / 1.2, innerWidth / 2, 0);
+    else if (step && e.target == canvas) turn(...step);
+    else return;
+    e.preventDefault();
+    wake();
+    touched = -1e9;
+  });
+}
+
+function draw() {
+  // one frame of everything: the flowers, then the panel that follows
+  dirty = false;
+  cues[cues.length - 1].start = clock.end;
+  timed(clock.t);
+  const landed = Math.max(count(text.births, clock.t - FLIGHT)
+    - count(text.exits, clock.t - clock.end), 0);
+  showPanel(clock.t, landed);
+  return landed;
+}
+
+function tick(now) {
+  requestAnimationFrame(tick);
+  // every beat of the screen is noted; a frame is drawn on every few
+  const q = quality, gap = now - clock.seen;
+  clock.seen = now;
+  if (gap > 0 && gap < 100) q.gaps[q.noted++ & 63] = gap;
+  if (!ready) return;
+  if (!q.beat) {
+    // the first few beats only measure the screen
+    if (q.noted < 10) return;
+    q.beat = Array.from(q.gaps.subarray(0, 10)).sort((a, b) => a - b)[2];
+    clock.last = now;
+  }
+  if (++q.turn % q.every) return;
+  const since = now - clock.last, dt = Math.min(since / 1000, 0.1);
+  clock.last = now;
+  const before = clock.t;
+  if (clock.playing && !scrubbing) {
+    clock.t += dt;
+    // while someone is looking around, the flowers stay
+    if (clock.t > BUILT && clock.t < clock.end && now - touched < 3000)
+      clock.end = Math.max(clock.end, clock.t + 4);
+    if (clock.t > clock.end + FADE) {
+      clock.t = START;
+      clock.end = END;
+    }
+    tune(since);
+  } else if (!dirty) return;
+  const landed = draw();
+  if (clock.playing) sound.frame(before, clock.t, landed);
+}
+
+async function main() {
+  try {
+    ink = await inkAtlas();
+    text = typeset();
+    setup();
+    fit();
+    new ResizeObserver(fit).observe($("app"));
+    controls();
+    canvas.addEventListener("webglcontextlost", e => {
+      e.preventDefault();
+      ready = false;
+    });
+    canvas.addEventListener("webglcontextrestored", () => {
+      setup();
+      dirty = true;
+      fit();
+      ready = true;
+    });
+    // a still picture for those who asked for less motion, or by address
+    const still = /t=(-?[\d.]+)/.exec(location.hash);
+    if (still || matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      clock.t = still ? +still[1] : 12.6;
+      play(false);
+    }
+    ready = true;
+    requestAnimationFrame(tick);
+  } catch (error) {
+    console.error(error);
+    $("sorry").hidden = false;
+    $("sorry").textContent = String(error && error.message || error);
+    $("hint").hidden = true;
+  }
+}
+
+main();
+</script>
+</body>
+</html>
